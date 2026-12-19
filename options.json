@@ -1,0 +1,165 @@
+{
+  "generated_at": "2026-12-19T01:09:52.365588+00:00",
+  "group_count": 1,
+  "total_variants": 4,
+  "groups": [
+    {
+      "ticker": "NOW",
+      "strategy": "wheel",
+      "variants": [
+        {
+          "ticker": "NOW",
+          "strategy": "wheel",
+          "expiration": "2027-01-15",
+          "dte": 27,
+          "legs": [
+            {
+              "action": "SELL",
+              "symbol": "NOW   270115P00072000",
+              "underlying": "NOW",
+              "expiration": "2027-01-15",
+              "strike": 72.0,
+              "right": "put",
+              "bid": 1.4,
+              "ask": 1.48,
+              "last": 1.43,
+              "volume": 367,
+              "open_interest": 5020,
+              "implied_volatility": 0.499660009,
+              "delta": -0.204593799,
+              "gamma": 0.025734855,
+              "theta": -0.0561786,
+              "vega": 0.062632511
+            }
+          ],
+          "net_credit": 1.44,
+          "net_debit": null,
+          "max_loss": 7056.0,
+          "max_profit": 144.0,
+          "breakeven": 70.56,
+          "breakeven_upper": null,
+          "roi_pct": 2.0,
+          "pop_est": 79.5,
+          "notes": [],
+          "variant_label": "20\u0394 27DTE",
+          "score": 27.6,
+          "recommended": false
+        },
+        {
+          "ticker": "NOW",
+          "strategy": "wheel",
+          "expiration": "2027-01-15",
+          "dte": 27,
+          "legs": [
+            {
+              "action": "SELL",
+              "symbol": "NOW   270115P00074000",
+              "underlying": "NOW",
+              "expiration": "2027-01-15",
+              "strike": 74.0,
+              "right": "put",
+              "bid": 1.9,
+              "ask": 2.11,
+              "last": 2.15,
+              "volume": 205,
+              "open_interest": 2149,
+              "implied_volatility": 0.490926015,
+              "delta": -0.262560521,
+              "gamma": 0.030088673,
+              "theta": -0.063406697,
+              "vega": 0.071948639
+            }
+          ],
+          "net_credit": 2.005,
+          "net_debit": null,
+          "max_loss": 7199.5,
+          "max_profit": 200.5,
+          "breakeven": 71.995,
+          "breakeven_upper": null,
+          "roi_pct": 2.709459459459459,
+          "pop_est": 73.7,
+          "notes": [],
+          "variant_label": "25\u0394 27DTE",
+          "score": 37.6,
+          "recommended": false
+        },
+        {
+          "ticker": "NOW",
+          "strategy": "wheel",
+          "expiration": "2027-01-15",
+          "dte": 27,
+          "legs": [
+            {
+              "action": "SELL",
+              "symbol": "NOW   270115P00075000",
+              "underlying": "NOW",
+              "expiration": "2027-01-15",
+              "strike": 75.0,
+              "right": "put",
+              "bid": 2.16,
+              "ask": 2.33,
+              "last": 2.28,
+              "volume": 665,
+              "open_interest": 3730,
+              "implied_volatility": 0.483047856,
+              "delta": -0.293559635,
+              "gamma": 0.032291551,
+              "theta": -0.065882371,
+              "vega": 0.075977074
+            }
+          ],
+          "net_credit": 2.245,
+          "net_debit": null,
+          "max_loss": 7275.5,
+          "max_profit": 224.5,
+          "breakeven": 72.755,
+          "breakeven_upper": null,
+          "roi_pct": 2.9933333333333336,
+          "pop_est": 70.6,
+          "notes": [],
+          "variant_label": "28\u0394 27DTE",
+          "score": 41.7,
+          "recommended": false
+        },
+        {
+          "ticker": "NOW",
+          "strategy": "wheel",
+          "expiration": "2027-01-15",
+          "dte": 27,
+          "legs": [
+            {
+              "action": "SELL",
+              "symbol": "NOW   270115P00076000",
+              "underlying": "NOW",
+              "expiration": "2027-01-15",
+              "strike": 76.0,
+              "right": "put",
+              "bid": 2.43,
+              "ask": 2.84,
+              "last": 2.63,
+              "volume": 186,
+              "open_interest": 8937,
+              "implied_volatility": 0.476525189,
+              "delta": -0.327083314,
+              "gamma": 0.03431182,
+              "theta": -0.068126406,
+              "vega": 0.079640343
+            }
+          ],
+          "net_credit": 2.635,
+          "net_debit": null,
+          "max_loss": 7336.499999999999,
+          "max_profit": 263.5,
+          "breakeven": 73.365,
+          "breakeven_upper": null,
+          "roi_pct": 3.4671052631578942,
+          "pop_est": 67.3,
+          "notes": [],
+          "variant_label": "32\u0394 27DTE",
+          "score": 48.6,
+          "recommended": true
+        }
+      ]
+    }
+  ]
+}

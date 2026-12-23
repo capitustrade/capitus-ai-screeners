@@ -1,0 +1,7037 @@
+{
+  "tickers_scanned": 332,
+  "results": [
+    {
+      "ticker": "FOXA",
+      "profile": {
+        "price": 73.11,
+        "iv_rank": 12.9564193,
+        "iv_percentile": 41.556072900000004,
+        "hv_30": 24.78,
+        "rsi_14": 67.43,
+        "pct_off_52w_high": -3.9416633819471816,
+        "price_above_ma50": true,
+        "price_above_ma200": true,
+        "earnings_date": "2027-02-03",
+        "days_to_earnings": 42,
+        "nearest_support": 72.24,
+        "nearest_resistance": 76.39,
+        "fair_value_mid": 64.49,
+        "fair_value_upside_pct": -11.8
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "momo_csp",
+          "score": 92.2,
+          "reasons": [],
+          "notes": [
+            "Continuation (CONT) \u00b7 bull regime",
+            "MACD cross up 1d ago",
+            "golden cross 63d ago",
+            "IV30 36.5 vs HV30 24.8 (ratio 1.47)",
+            "ADX 20.9",
+            "ATR 2.10 (2.9%) \u2192 strike zone ~$69.96"
+          ]
+        }
+      ]
+    },
+    {
+      "ticker": "BRK.B",
+      "profile": {
+        "price": 584.17,
+        "iv_rank": 32.6750449,
+        "iv_percentile": 23.4946105,
+        "hv_30": 14.07,
+        "rsi_14": 61.94,
+        "pct_off_52w_high": -1.4790703949809585,
+        "price_above_ma50": true,
+        "price_above_ma200": true,
+        "earnings_date": "2026-11-07",
+        "days_to_earnings": -46,
+        "nearest_support": 566.37,
+        "nearest_resistance": 585.8,
+        "fair_value_mid": 534.39,
+        "fair_value_upside_pct": -8.5
+      },
+      "analyst": {
+        "consensus": "Sell",
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "momo_csp",
+          "score": 92.0,
+          "reasons": [],
+          "notes": [
+            "Continuation (CONT) \u00b7 bull regime",
+            "MACD cross up 0d ago",
+            "golden cross 102d ago",
+            "IV30 15.9 vs HV30 14.1 (ratio 1.13)",
+            "ADX 21.0",
+            "ATR 8.68 (1.5%) \u2192 strike zone ~$571.15"
+          ]
+        },
+        {
+          "strategy": "cal_high_iv",
+          "score": 40.5,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "PG",
+      "profile": {
+        "price": 173.94,
+        "iv_rank": 27.1186441,
+        "iv_percentile": 33.718092,
+        "hv_30": 12.24,
+        "rsi_14": 57.12,
+        "pct_off_52w_high": -1.7732098486559829,
+        "price_above_ma50": true,
+        "price_above_ma200": true,
+        "earnings_date": "2027-01-22",
+        "days_to_earnings": 30,
+        "nearest_support": 173.59,
+        "nearest_resistance": 174.07,
+        "fair_value_mid": 159.44,
+        "fair_value_upside_pct": -8.3
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "pmcc",
+          "score": 87.3,
+          "reasons": [],
+          "notes": []
+        },
+        {
+          "strategy": "cal_low_iv",
+          "score": 52.3,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "VICI",
+      "profile": {
+        "price": 23.75,
+        "iv_rank": 73.6391129,
+        "iv_percentile": 33.2805633,
+        "hv_30": 18.82,
+        "rsi_14": 44.3,
+        "pct_off_52w_high": -21.772068511198945,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2026-10-28",
+        "days_to_earnings": -56,
+        "nearest_support": 23.36,
+        "nearest_resistance": 23.86,
+        "fair_value_mid": 25.62,
+        "fair_value_upside_pct": 7.9
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "condor",
+          "score": 84.0,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "MMM",
+      "profile": {
+        "price": 184.85,
+        "iv_rank": 33.1677704,
+        "iv_percentile": 36.828681200000005,
+        "hv_30": 26.18,
+        "rsi_14": 50.66,
+        "pct_off_52w_high": -4.691930910028355,
+        "price_above_ma50": true,
+        "price_above_ma200": true,
+        "earnings_date": "2027-01-19",
+        "days_to_earnings": 27,
+        "nearest_support": 184.8,
+        "nearest_resistance": 190.0,
+        "fair_value_mid": 172.39,
+        "fair_value_upside_pct": -6.7
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "double_cal",
+          "score": 83.6,
+          "reasons": [],
+          "notes": []
+        },
+        {
+          "strategy": "pmcc",
+          "score": 72.6,
+          "reasons": [],
+          "notes": []
+        },
+        {
+          "strategy": "cal_high_iv",
+          "score": 46.5,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "TSN",
+      "profile": {
+        "price": 62.25,
+        "iv_rank": 28.8753799,
+        "iv_percentile": 31.017174600000004,
+        "hv_30": 21.03,
+        "rsi_14": 50.99,
+        "pct_off_52w_high": -9.454545454545455,
+        "price_above_ma50": true,
+        "price_above_ma200": true,
+        "earnings_date": "2027-02-01",
+        "days_to_earnings": 40,
+        "nearest_support": 62.14,
+        "nearest_resistance": 63.0,
+        "fair_value_mid": 59.48,
+        "fair_value_upside_pct": -4.4
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "pmcc",
+          "score": 83.4,
+          "reasons": [],
+          "notes": []
+        },
+        {
+          "strategy": "double_cal",
+          "score": 73.1,
+          "reasons": [],
+          "notes": []
+        },
+        {
+          "strategy": "cal_low_iv",
+          "score": 46.6,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "MPC",
+      "profile": {
+        "price": 367.24,
+        "iv_rank": 36.0893855,
+        "iv_percentile": 39.9302046,
+        "hv_30": 33.93,
+        "rsi_14": 49.0,
+        "pct_off_52w_high": -24.267920481728947,
+        "price_above_ma50": false,
+        "price_above_ma200": true,
+        "earnings_date": "2027-02-02",
+        "days_to_earnings": 41,
+        "nearest_support": 350.0,
+        "nearest_resistance": 367.66,
+        "fair_value_mid": 436.69,
+        "fair_value_upside_pct": 18.9
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "double_cal",
+          "score": 81.8,
+          "reasons": [],
+          "notes": []
+        },
+        {
+          "strategy": "momo_csp",
+          "score": 72.0,
+          "reasons": [],
+          "notes": [
+            "Reversal (REVR) \u00b7 bull regime",
+            "MACD cross up 2d ago",
+            "IV30 40.7 vs HV30 33.9 (ratio 1.20)",
+            "ADX 23.6",
+            "ATR 13.52 (3.7%) \u2192 strike zone ~$346.96"
+          ]
+        },
+        {
+          "strategy": "cal_high_iv",
+          "score": 33.0,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "BAX",
+      "profile": {
+        "price": 26.28,
+        "iv_rank": 6.24508,
+        "iv_percentile": 30.762482400000003,
+        "hv_30": 29.51,
+        "rsi_14": 54.86,
+        "pct_off_52w_high": -7.301587301587302,
+        "price_above_ma50": true,
+        "price_above_ma200": true,
+        "earnings_date": "2027-02-11",
+        "days_to_earnings": 50,
+        "nearest_support": 26.1,
+        "nearest_resistance": 27.09,
+        "fair_value_mid": 23.85,
+        "fair_value_upside_pct": -9.2
+      },
+      "analyst": {
+        "consensus": "Hold",
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 78.0,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "PEG",
+      "profile": {
+        "price": 74.28,
+        "iv_rank": 9.388971699999999,
+        "iv_percentile": 25.132430300000003,
+        "hv_30": 17.5,
+        "rsi_14": 52.07,
+        "pct_off_52w_high": -14.57159286946521,
+        "price_above_ma50": true,
+        "price_above_ma200": false,
+        "earnings_date": "2026-11-02",
+        "days_to_earnings": -51,
+        "nearest_support": 73.78,
+        "nearest_resistance": 74.65,
+        "fair_value_mid": 71.82,
+        "fair_value_upside_pct": -3.3
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 76.3,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "COP",
+      "profile": {
+        "price": 135.24,
+        "iv_rank": 7.2955975,
+        "iv_percentile": 9.8975373,
+        "hv_30": 31.23,
+        "rsi_14": 52.78,
+        "pct_off_52w_high": -12.198922287865994,
+        "price_above_ma50": true,
+        "price_above_ma200": true,
+        "earnings_date": "2027-02-04",
+        "days_to_earnings": 43,
+        "nearest_support": 134.68,
+        "nearest_resistance": 135.87,
+        "fair_value_mid": 124.45,
+        "fair_value_upside_pct": -8.0
+      },
+      "analyst": {
+        "consensus": "Buy",
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 75.2,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "GE",
+      "profile": {
+        "price": 347.91,
+        "iv_rank": 32.2625698,
+        "iv_percentile": 36.6390157,
+        "hv_30": 37.34,
+        "rsi_14": 58.47,
+        "pct_off_52w_high": -8.737736739940193,
+        "price_above_ma50": true,
+        "price_above_ma200": true,
+        "earnings_date": "2027-01-28",
+        "days_to_earnings": 36,
+        "nearest_support": 346.03,
+        "nearest_resistance": 349.15,
+        "fair_value_mid": 324.76,
+        "fair_value_upside_pct": -6.7
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "pmcc",
+          "score": 75.0,
+          "reasons": [],
+          "notes": []
+        },
+        {
+          "strategy": "double_cal",
+          "score": 53.7,
+          "reasons": [],
+          "notes": []
+        },
+        {
+          "strategy": "cal_high_iv",
+          "score": 39.1,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "UNH",
+      "profile": {
+        "price": 344.11,
+        "iv_rank": 33.0559254,
+        "iv_percentile": 47.1733912,
+        "hv_30": 25.58,
+        "rsi_14": 40.54,
+        "pct_off_52w_high": -21.138993926893548,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-01-15",
+        "days_to_earnings": 23,
+        "nearest_support": 325.25,
+        "nearest_resistance": 350.0,
+        "fair_value_mid": 366.34,
+        "fair_value_upside_pct": 6.5
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "momo_csp",
+          "score": 74.7,
+          "reasons": [],
+          "notes": [
+            "Reversal (REVR) \u00b7 mixed regime",
+            "MACD cross up 3d ago",
+            "golden cross 151d ago",
+            "IV30 36.4 vs HV30 25.6 (ratio 1.42)",
+            "ADX 29.5",
+            "ATR 11.01 (3.2%) \u2192 strike zone ~$327.59"
+          ]
+        },
+        {
+          "strategy": "cal_high_iv",
+          "score": 14.9,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "UPS",
+      "profile": {
+        "price": 113.19,
+        "iv_rank": 7.6314565000000005,
+        "iv_percentile": 5.8540674,
+        "hv_30": 27.09,
+        "rsi_14": 56.17,
+        "pct_off_52w_high": -5.675000000000002,
+        "price_above_ma50": true,
+        "price_above_ma200": true,
+        "earnings_date": "2027-01-26",
+        "days_to_earnings": 34,
+        "nearest_support": 110.53,
+        "nearest_resistance": 113.24,
+        "fair_value_mid": 106.44,
+        "fair_value_upside_pct": -6.0
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 74.3,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "PEP",
+      "profile": {
+        "price": 139.21,
+        "iv_rank": 10.530191499999999,
+        "iv_percentile": 9.9410288,
+        "hv_30": 21.7,
+        "rsi_14": 51.91,
+        "pct_off_52w_high": -18.347117132969675,
+        "price_above_ma50": true,
+        "price_above_ma200": false,
+        "earnings_date": "2027-02-02",
+        "days_to_earnings": 41,
+        "nearest_support": 139.0,
+        "nearest_resistance": 139.26,
+        "fair_value_mid": 141.67,
+        "fair_value_upside_pct": 1.8
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 72.8,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "BSX",
+      "profile": {
+        "price": 45.85,
+        "iv_rank": 29.358974399999997,
+        "iv_percentile": 29.152908900000003,
+        "hv_30": 27.67,
+        "rsi_14": 57.91,
+        "pct_off_52w_high": -53.522554485555,
+        "price_above_ma50": true,
+        "price_above_ma200": false,
+        "earnings_date": "2027-02-03",
+        "days_to_earnings": 42,
+        "nearest_support": 45.81,
+        "nearest_resistance": 45.87,
+        "fair_value_mid": 55.28,
+        "fair_value_upside_pct": 20.6
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "pmcc",
+          "score": 72.6,
+          "reasons": [],
+          "notes": []
+        },
+        {
+          "strategy": "cal_low_iv",
+          "score": 41.4,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "CNC",
+      "profile": {
+        "price": 63.8,
+        "iv_rank": 11.768184499999998,
+        "iv_percentile": 13.477041,
+        "hv_30": 39.32,
+        "rsi_14": 49.47,
+        "pct_off_52w_high": -16.063675832127362,
+        "price_above_ma50": false,
+        "price_above_ma200": true,
+        "earnings_date": "2027-02-05",
+        "days_to_earnings": 44,
+        "nearest_support": 63.36,
+        "nearest_resistance": 64.85,
+        "fair_value_mid": 60.08,
+        "fair_value_upside_pct": -5.8
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "momo_csp",
+          "score": 72.0,
+          "reasons": [],
+          "notes": [
+            "Reversal (REVR) \u00b7 bull regime",
+            "MACD cross up 1d ago",
+            "golden cross 225d ago",
+            "IV30 41.9 vs HV30 39.3 (ratio 1.07)",
+            "ADX 23.7",
+            "ATR 2.80 (4.4%) \u2192 strike zone ~$59.59"
+          ]
+        },
+        {
+          "strategy": "cal_low_iv",
+          "score": 48.9,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "LEN",
+      "profile": {
+        "price": 62.76,
+        "iv_rank": 38.5145106,
+        "iv_percentile": 47.5904936,
+        "hv_30": 40.41,
+        "rsi_14": 23.3,
+        "pct_off_52w_high": -49.10801167693805,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2026-12-16",
+        "days_to_earnings": -7,
+        "nearest_support": 60.0,
+        "nearest_resistance": 70.0,
+        "fair_value_mid": 86.52,
+        "fair_value_upside_pct": 37.9
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "wheel",
+          "score": 71.6,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "WELL",
+      "profile": {
+        "price": 258.65,
+        "iv_rank": 26.6272189,
+        "iv_percentile": 8.182953900000001,
+        "hv_30": 17.0,
+        "rsi_14": 65.66,
+        "pct_off_52w_high": 0.0,
+        "price_above_ma50": true,
+        "price_above_ma200": true,
+        "earnings_date": "2027-02-09",
+        "days_to_earnings": 48,
+        "nearest_support": 258.26,
+        "nearest_resistance": 275.0,
+        "fair_value_mid": 230.16,
+        "fair_value_upside_pct": -11.0
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "momo_csp",
+          "score": 71.5,
+          "reasons": [],
+          "notes": [
+            "Continuation (CONT) \u00b7 bull regime",
+            "MACD cross up 1d ago",
+            "IV30 23.5 vs HV30 17.0 (ratio 1.38)",
+            "ADX 17.5",
+            "ATR 5.10 (2.0%) \u2192 strike zone ~$251.00"
+          ]
+        },
+        {
+          "strategy": "cal_low_iv",
+          "score": 32.7,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "EW",
+      "profile": {
+        "price": 105.79,
+        "iv_rank": 12.0797011,
+        "iv_percentile": 9.056528799999999,
+        "hv_30": 19.5,
+        "rsi_14": 56.25,
+        "pct_off_52w_high": -1.9373377827215326,
+        "price_above_ma50": true,
+        "price_above_ma200": true,
+        "earnings_date": "2027-02-09",
+        "days_to_earnings": 48,
+        "nearest_support": 103.77,
+        "nearest_resistance": 108.15,
+        "fair_value_mid": 94.05,
+        "fair_value_upside_pct": -11.1
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 71.3,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "PLD",
+      "profile": {
+        "price": 129.81,
+        "iv_rank": 10.4704097,
+        "iv_percentile": 11.672349899999999,
+        "hv_30": 17.64,
+        "rsi_14": 57.65,
+        "pct_off_52w_high": -13.494602159136345,
+        "price_above_ma50": true,
+        "price_above_ma200": false,
+        "earnings_date": "2027-01-21",
+        "days_to_earnings": 29,
+        "nearest_support": 129.7,
+        "nearest_resistance": 130.0,
+        "fair_value_mid": 132.37,
+        "fair_value_upside_pct": 2.0
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 71.2,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "VZ",
+      "profile": {
+        "price": 50.41,
+        "iv_rank": 10.6213873,
+        "iv_percentile": 5.1427629,
+        "hv_30": 19.8,
+        "rsi_14": 69.21,
+        "pct_off_52w_high": -2.021379980563666,
+        "price_above_ma50": true,
+        "price_above_ma200": true,
+        "earnings_date": "2027-01-29",
+        "days_to_earnings": 37,
+        "nearest_support": 50.0,
+        "nearest_resistance": 51.3,
+        "fair_value_mid": 46.32,
+        "fair_value_upside_pct": -8.1
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "momo_csp",
+          "score": 71.1,
+          "reasons": [],
+          "notes": [
+            "Continuation (CONT) \u00b7 mixed regime",
+            "MACD cross up 2d ago",
+            "death cross 34d ago",
+            "IV30 21.2 vs HV30 19.8 (ratio 1.07)",
+            "ADX 18.0",
+            "ATR 1.01 (2.0%) \u2192 strike zone ~$48.89"
+          ]
+        }
+      ]
+    },
+    {
+      "ticker": "RTX",
+      "profile": {
+        "price": 206.84,
+        "iv_rank": 6.1546554,
+        "iv_percentile": 4.9479264,
+        "hv_30": 20.99,
+        "rsi_14": 59.79,
+        "pct_off_52w_high": -8.270876757284139,
+        "price_above_ma50": true,
+        "price_above_ma200": true,
+        "earnings_date": "2027-01-26",
+        "days_to_earnings": 34,
+        "nearest_support": 205.35,
+        "nearest_resistance": 207.04,
+        "fair_value_mid": 196.09,
+        "fair_value_upside_pct": -5.2
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 71.0,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "CZR",
+      "profile": {
+        "price": 29.4,
+        "iv_rank": 6.5337293,
+        "iv_percentile": 99.8614814,
+        "hv_30": 5.15,
+        "rsi_14": 50.92,
+        "pct_off_52w_high": -3.3212758960868185,
+        "price_above_ma50": true,
+        "price_above_ma200": true,
+        "earnings_date": "2026-10-27",
+        "days_to_earnings": -57,
+        "nearest_support": 29.36,
+        "nearest_resistance": 29.61,
+        "fair_value_mid": 27.73,
+        "fair_value_upside_pct": -5.7
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "momo_csp",
+          "score": 70.0,
+          "reasons": [],
+          "notes": [
+            "Continuation (CONT) \u00b7 bull regime",
+            "MACD cross up 3d ago",
+            "golden cross 173d ago",
+            "IV30 189.7 vs HV30 5.2 (ratio 36.83)",
+            "ADX 16.3",
+            "ATR 0.18 (0.6%) \u2192 strike zone ~$29.13"
+          ]
+        }
+      ]
+    },
+    {
+      "ticker": "ROL",
+      "profile": {
+        "price": 37.93,
+        "iv_rank": 51.504102100000004,
+        "iv_percentile": 73.41159999999999,
+        "hv_30": 25.46,
+        "rsi_14": 55.34,
+        "pct_off_52w_high": -42.17987804878048,
+        "price_above_ma50": true,
+        "price_above_ma200": false,
+        "earnings_date": "2027-02-10",
+        "days_to_earnings": 49,
+        "nearest_support": 37.73,
+        "nearest_resistance": 38.59,
+        "fair_value_mid": 41.96,
+        "fair_value_upside_pct": 10.6
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_high_iv",
+          "score": 69.4,
+          "reasons": [],
+          "notes": []
+        },
+        {
+          "strategy": "condor",
+          "score": 54.1,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "MSTY",
+      "profile": {
+        "price": 5.97,
+        "iv_rank": 41.048695800000004,
+        "iv_percentile": 89.7220036,
+        "hv_30": null,
+        "rsi_14": 32.2,
+        "pct_off_52w_high": -81.89262966333031,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": null,
+        "days_to_earnings": null,
+        "nearest_support": 5.16,
+        "nearest_resistance": 6.0,
+        "fair_value_mid": 17.07,
+        "fair_value_upside_pct": 185.9
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "wheel",
+          "score": 68.1,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "NWSA",
+      "profile": {
+        "price": 26.53,
+        "iv_rank": 52.2821577,
+        "iv_percentile": 94.40452259999999,
+        "hv_30": 20.05,
+        "rsi_14": 50.97,
+        "pct_off_52w_high": -14.940686117345303,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-02-04",
+        "days_to_earnings": 43,
+        "nearest_support": 26.47,
+        "nearest_resistance": 27.05,
+        "fair_value_mid": 27.18,
+        "fair_value_upside_pct": 2.5
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "condor",
+          "score": 68.1,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "DOC",
+      "profile": {
+        "price": 20.48,
+        "iv_rank": 17.492162999999998,
+        "iv_percentile": 64.51429279999999,
+        "hv_30": 23.39,
+        "rsi_14": 56.99,
+        "pct_off_52w_high": -10.254163014899211,
+        "price_above_ma50": true,
+        "price_above_ma200": true,
+        "earnings_date": "2027-02-01",
+        "days_to_earnings": 40,
+        "nearest_support": 20.4,
+        "nearest_resistance": 20.91,
+        "fair_value_mid": 19.66,
+        "fair_value_upside_pct": -4.0
+      },
+      "analyst": {
+        "consensus": "Hold",
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "pmcc",
+          "score": 68.0,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "ABBV",
+      "profile": {
+        "price": 288.17,
+        "iv_rank": 12.837837799999999,
+        "iv_percentile": 9.7076713,
+        "hv_30": 21.91,
+        "rsi_14": 50.76,
+        "pct_off_52w_high": -4.0329026242173835,
+        "price_above_ma50": true,
+        "price_above_ma200": true,
+        "earnings_date": "2027-02-03",
+        "days_to_earnings": 42,
+        "nearest_support": 284.77,
+        "nearest_resistance": 291.4,
+        "fair_value_mid": 262.35,
+        "fair_value_upside_pct": -9.0
+      },
+      "analyst": {
+        "consensus": "Strong Buy",
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 67.2,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "INVH",
+      "profile": {
+        "price": 27.44,
+        "iv_rank": 19.6572228,
+        "iv_percentile": 24.3273154,
+        "hv_30": 16.16,
+        "rsi_14": 54.06,
+        "pct_off_52w_high": -10.2974828375286,
+        "price_above_ma50": true,
+        "price_above_ma200": false,
+        "earnings_date": "2026-10-28",
+        "days_to_earnings": -56,
+        "nearest_support": 27.26,
+        "nearest_resistance": 27.63,
+        "fair_value_mid": 27.66,
+        "fair_value_upside_pct": 0.8
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 67.2,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "USO",
+      "profile": {
+        "price": 142.59,
+        "iv_rank": 9.969755900000001,
+        "iv_percentile": 12.2444652,
+        "hv_30": 42.06,
+        "rsi_14": 55.27,
+        "pct_off_52w_high": -15.890992744646965,
+        "price_above_ma50": true,
+        "price_above_ma200": true,
+        "earnings_date": null,
+        "days_to_earnings": null,
+        "nearest_support": 142.25,
+        "nearest_resistance": 143.98,
+        "fair_value_mid": 129.99,
+        "fair_value_upside_pct": -8.8
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 67.2,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "CCL",
+      "profile": {
+        "price": 30.54,
+        "iv_rank": 5.7200709000000005,
+        "iv_percentile": 4.5259856,
+        "hv_30": 42.69,
+        "rsi_14": 58.09,
+        "pct_off_52w_high": -10.150044130626663,
+        "price_above_ma50": true,
+        "price_above_ma200": true,
+        "earnings_date": "2026-12-18",
+        "days_to_earnings": -5,
+        "nearest_support": 30.52,
+        "nearest_resistance": 31.57,
+        "fair_value_mid": 27.76,
+        "fair_value_upside_pct": -9.1
+      },
+      "analyst": {
+        "consensus": "Buy",
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 66.5,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "ABNB",
+      "profile": {
+        "price": 184.61,
+        "iv_rank": 15.998379900000002,
+        "iv_percentile": 7.6759489,
+        "hv_30": 30.92,
+        "rsi_14": 53.86,
+        "pct_off_52w_high": -3.0918635170603603,
+        "price_above_ma50": true,
+        "price_above_ma200": true,
+        "earnings_date": "2027-02-11",
+        "days_to_earnings": 50,
+        "nearest_support": 180.0,
+        "nearest_resistance": 187.12,
+        "fair_value_mid": 163.32,
+        "fair_value_upside_pct": -11.5
+      },
+      "analyst": {
+        "consensus": "Buy",
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 66.0,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "MTCH",
+      "profile": {
+        "price": 42.37,
+        "iv_rank": 44.175240599999995,
+        "iv_percentile": 15.921668799999999,
+        "hv_30": 32.61,
+        "rsi_14": 51.96,
+        "pct_off_52w_high": -8.940468514936608,
+        "price_above_ma50": true,
+        "price_above_ma200": true,
+        "earnings_date": "2027-02-02",
+        "days_to_earnings": 41,
+        "nearest_support": 41.72,
+        "nearest_resistance": 42.47,
+        "fair_value_mid": 39.36,
+        "fair_value_upside_pct": -7.1
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "momo_csp",
+          "score": 66.0,
+          "reasons": [],
+          "notes": [
+            "Continuation (CONT) \u00b7 bull regime",
+            "MACD cross up 2d ago",
+            "golden cross 151d ago",
+            "IV30 33.6 vs HV30 32.6 (ratio 1.03)",
+            "ADX 12.1",
+            "ATR 1.35 (3.2%) \u2192 strike zone ~$40.34"
+          ]
+        },
+        {
+          "strategy": "cal_high_iv",
+          "score": 57.9,
+          "reasons": [],
+          "notes": []
+        },
+        {
+          "strategy": "condor",
+          "score": 46.8,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "V",
+      "profile": {
+        "price": 438.72,
+        "iv_rank": 7.610853700000001,
+        "iv_percentile": 7.6269465,
+        "hv_30": 19.37,
+        "rsi_14": 61.5,
+        "pct_off_52w_high": -0.22741744746656964,
+        "price_above_ma50": true,
+        "price_above_ma200": true,
+        "earnings_date": "2027-02-04",
+        "days_to_earnings": 43,
+        "nearest_support": 430.99,
+        "nearest_resistance": 441.86,
+        "fair_value_mid": 384.13,
+        "fair_value_upside_pct": -12.4
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 66.0,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "XEL",
+      "profile": {
+        "price": 78.93,
+        "iv_rank": 14.634146300000001,
+        "iv_percentile": 0.6062046,
+        "hv_30": 18.22,
+        "rsi_14": 50.39,
+        "pct_off_52w_high": -5.934930282445465,
+        "price_above_ma50": true,
+        "price_above_ma200": true,
+        "earnings_date": "2027-02-04",
+        "days_to_earnings": 43,
+        "nearest_support": 78.54,
+        "nearest_resistance": 79.06,
+        "fair_value_mid": 78.69,
+        "fair_value_upside_pct": -0.3
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 65.5,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "VTRS",
+      "profile": {
+        "price": 19.68,
+        "iv_rank": 43.4943094,
+        "iv_percentile": 39.0214143,
+        "hv_30": 30.09,
+        "rsi_14": 50.41,
+        "pct_off_52w_high": -6.552706552706549,
+        "price_above_ma50": true,
+        "price_above_ma200": true,
+        "earnings_date": "2026-11-05",
+        "days_to_earnings": -48,
+        "nearest_support": 19.43,
+        "nearest_resistance": 20.0,
+        "fair_value_mid": 17.47,
+        "fair_value_upside_pct": -11.2
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "double_cal",
+          "score": 65.2,
+          "reasons": [],
+          "notes": []
+        },
+        {
+          "strategy": "pmcc",
+          "score": 55.0,
+          "reasons": [],
+          "notes": []
+        },
+        {
+          "strategy": "cal_high_iv",
+          "score": 54.9,
+          "reasons": [],
+          "notes": []
+        },
+        {
+          "strategy": "condor",
+          "score": 51.1,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "SPCE",
+      "profile": {
+        "price": 1.13,
+        "iv_rank": 42.2350674,
+        "iv_percentile": 38.7693456,
+        "hv_30": 88.41,
+        "rsi_14": 36.67,
+        "pct_off_52w_high": -84.97340425531915,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2026-11-12",
+        "days_to_earnings": -41,
+        "nearest_support": 1.12,
+        "nearest_resistance": 1.41,
+        "fair_value_mid": 2.78,
+        "fair_value_upside_pct": 145.9
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "wheel",
+          "score": 65.0,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "CTVA",
+      "profile": {
+        "price": 7.61,
+        "iv_rank": 46.0362525,
+        "iv_percentile": 99.9999376,
+        "hv_30": 34.09,
+        "rsi_14": 31.87,
+        "pct_off_52w_high": -53.169230769230765,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-02-02",
+        "days_to_earnings": 41,
+        "nearest_support": 7.0,
+        "nearest_resistance": 7.82,
+        "fair_value_mid": 11.56,
+        "fair_value_upside_pct": 51.8
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "wheel",
+          "score": 64.5,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "GEN",
+      "profile": {
+        "price": 32.49,
+        "iv_rank": 37.5,
+        "iv_percentile": 29.2116822,
+        "hv_30": 33.4,
+        "rsi_14": 61.96,
+        "pct_off_52w_high": -0.9753124047546488,
+        "price_above_ma50": true,
+        "price_above_ma200": true,
+        "earnings_date": "2027-02-04",
+        "days_to_earnings": 43,
+        "nearest_support": 31.57,
+        "nearest_resistance": 33.07,
+        "fair_value_mid": 27.34,
+        "fair_value_upside_pct": -15.9
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "pmcc",
+          "score": 64.3,
+          "reasons": [],
+          "notes": []
+        },
+        {
+          "strategy": "cal_high_iv",
+          "score": 38.3,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "CMG",
+      "profile": {
+        "price": 36.81,
+        "iv_rank": 8.6328125,
+        "iv_percentile": 11.8799225,
+        "hv_30": 44.91,
+        "rsi_14": 50.81,
+        "pct_off_52w_high": -9.933936873011978,
+        "price_above_ma50": true,
+        "price_above_ma200": true,
+        "earnings_date": "2027-02-02",
+        "days_to_earnings": 41,
+        "nearest_support": 35.74,
+        "nearest_resistance": 36.89,
+        "fair_value_mid": 35.13,
+        "fair_value_upside_pct": -4.6
+      },
+      "analyst": {
+        "consensus": "Buy",
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 63.7,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "IREN",
+      "profile": {
+        "price": 12.34,
+        "iv_rank": 42.8540042,
+        "iv_percentile": 45.2321016,
+        "hv_30": null,
+        "rsi_14": 38.75,
+        "pct_off_52w_high": -81.81014150943395,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-02-04",
+        "days_to_earnings": 43,
+        "nearest_support": 11.34,
+        "nearest_resistance": 14.54,
+        "fair_value_mid": 31.33,
+        "fair_value_upside_pct": 153.9
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "wheel",
+          "score": 63.5,
+          "reasons": [],
+          "notes": []
+        },
+        {
+          "strategy": "condor",
+          "score": 20.8,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "IBIT",
+      "profile": {
+        "price": 26.59,
+        "iv_rank": 46.179111,
+        "iv_percentile": 98.4350415,
+        "hv_30": null,
+        "rsi_14": 33.86,
+        "pct_off_52w_high": -52.03823953823954,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": null,
+        "days_to_earnings": null,
+        "nearest_support": 26.05,
+        "nearest_resistance": 30.0,
+        "fair_value_mid": 38.98,
+        "fair_value_upside_pct": 46.6
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "wheel",
+          "score": 63.4,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "TOST",
+      "profile": {
+        "price": 33.21,
+        "iv_rank": 7.444471599999999,
+        "iv_percentile": 6.4254915,
+        "hv_30": 43.25,
+        "rsi_14": 49.44,
+        "pct_off_52w_high": -10.917381974248928,
+        "price_above_ma50": true,
+        "price_above_ma200": true,
+        "earnings_date": "2027-02-11",
+        "days_to_earnings": 50,
+        "nearest_support": 33.12,
+        "nearest_resistance": 33.28,
+        "fair_value_mid": 31.75,
+        "fair_value_upside_pct": -4.4
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 63.0,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "LVS",
+      "profile": {
+        "price": 34.99,
+        "iv_rank": 38.6135182,
+        "iv_percentile": 20.6635421,
+        "hv_30": 41.99,
+        "rsi_14": 38.87,
+        "pct_off_52w_high": -47.70587356150052,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-01-27",
+        "days_to_earnings": 35,
+        "nearest_support": 33.9,
+        "nearest_resistance": 35.04,
+        "fair_value_mid": 44.14,
+        "fair_value_upside_pct": 26.2
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "wheel",
+          "score": 62.9,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "PCG",
+      "profile": {
+        "price": 14.74,
+        "iv_rank": 25.589018600000003,
+        "iv_percentile": 28.2956832,
+        "hv_30": 31.07,
+        "rsi_14": 59.8,
+        "pct_off_52w_high": -22.86760858189429,
+        "price_above_ma50": true,
+        "price_above_ma200": false,
+        "earnings_date": "2027-02-11",
+        "days_to_earnings": 50,
+        "nearest_support": 14.08,
+        "nearest_resistance": 14.77,
+        "fair_value_mid": 18.06,
+        "fair_value_upside_pct": 22.5
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "pmcc",
+          "score": 62.9,
+          "reasons": [],
+          "notes": []
+        },
+        {
+          "strategy": "cal_low_iv",
+          "score": 41.0,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "XRAY",
+      "profile": {
+        "price": 7.64,
+        "iv_rank": 41.993544,
+        "iv_percentile": 99.9891348,
+        "hv_30": 22.25,
+        "rsi_14": 39.43,
+        "pct_off_52w_high": -47.95640326975477,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2026-11-05",
+        "days_to_earnings": -48,
+        "nearest_support": 7.15,
+        "nearest_resistance": 8.0,
+        "fair_value_mid": 10.15,
+        "fair_value_upside_pct": 32.9
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "wheel",
+          "score": 62.4,
+          "reasons": [],
+          "notes": []
+        },
+        {
+          "strategy": "condor",
+          "score": 35.3,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "ABT",
+      "profile": {
+        "price": 105.98,
+        "iv_rank": 35.318642,
+        "iv_percentile": 32.1652051,
+        "hv_30": 25.98,
+        "rsi_14": 52.37,
+        "pct_off_52w_high": -17.060572859602438,
+        "price_above_ma50": true,
+        "price_above_ma200": true,
+        "earnings_date": "2027-01-28",
+        "days_to_earnings": 36,
+        "nearest_support": 105.51,
+        "nearest_resistance": 106.35,
+        "fair_value_mid": 105.33,
+        "fair_value_upside_pct": -0.6
+      },
+      "analyst": {
+        "consensus": "Buy",
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "pmcc",
+          "score": 61.7,
+          "reasons": [],
+          "notes": []
+        },
+        {
+          "strategy": "momo_csp",
+          "score": 58.2,
+          "reasons": [],
+          "notes": [
+            "Reversal (REVR) \u00b7 bull regime",
+            "MACD cross up 1d ago",
+            "golden cross 68d ago",
+            "IV30 26.2 vs HV30 26.0 (ratio 1.01)",
+            "ADX 9.6",
+            "ATR 2.67 (2.5%) \u2192 strike zone ~$101.97"
+          ]
+        },
+        {
+          "strategy": "cal_high_iv",
+          "score": 52.4,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "CBRE",
+      "profile": {
+        "price": 136.43,
+        "iv_rank": 19.1613723,
+        "iv_percentile": 14.691069100000002,
+        "hv_30": 31.65,
+        "rsi_14": 53.96,
+        "pct_off_52w_high": -20.499970864168755,
+        "price_above_ma50": true,
+        "price_above_ma200": false,
+        "earnings_date": "2027-02-11",
+        "days_to_earnings": 50,
+        "nearest_support": 134.51,
+        "nearest_resistance": 136.97,
+        "fair_value_mid": 139.61,
+        "fair_value_upside_pct": 2.3
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 61.7,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "DIS",
+      "profile": {
+        "price": 132.15,
+        "iv_rank": 6.5018807,
+        "iv_percentile": 9.1008063,
+        "hv_30": 23.04,
+        "rsi_14": 63.55,
+        "pct_off_52w_high": -0.7659382743861094,
+        "price_above_ma50": true,
+        "price_above_ma200": true,
+        "earnings_date": "2027-02-01",
+        "days_to_earnings": 40,
+        "nearest_support": 130.0,
+        "nearest_resistance": 134.14,
+        "fair_value_mid": 114.29,
+        "fair_value_upside_pct": -13.5
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 61.7,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "SCHW",
+      "profile": {
+        "price": 94.75,
+        "iv_rank": 48.660496800000004,
+        "iv_percentile": 51.7892288,
+        "hv_30": 25.67,
+        "rsi_14": 57.83,
+        "pct_off_52w_high": -16.630004399472067,
+        "price_above_ma50": true,
+        "price_above_ma200": false,
+        "earnings_date": "2027-01-20",
+        "days_to_earnings": 28,
+        "nearest_support": 93.4,
+        "nearest_resistance": 94.81,
+        "fair_value_mid": 96.14,
+        "fair_value_upside_pct": 1.5
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_high_iv",
+          "score": 61.1,
+          "reasons": [],
+          "notes": []
+        },
+        {
+          "strategy": "pmcc",
+          "score": 46.6,
+          "reasons": [],
+          "notes": []
+        },
+        {
+          "strategy": "condor",
+          "score": 45.7,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "XLE",
+      "profile": {
+        "price": 61.45,
+        "iv_rank": 50.11485449999999,
+        "iv_percentile": 7.5445690999999995,
+        "hv_30": 26.26,
+        "rsi_14": 50.78,
+        "pct_off_52w_high": -12.239360182804903,
+        "price_above_ma50": false,
+        "price_above_ma200": true,
+        "earnings_date": null,
+        "days_to_earnings": null,
+        "nearest_support": 60.9,
+        "nearest_resistance": 61.7,
+        "fair_value_mid": 59.6,
+        "fair_value_upside_pct": -3.0
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "condor",
+          "score": 61.0,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "XAR",
+      "profile": {
+        "price": 238.0,
+        "iv_rank": 58.2236842,
+        "iv_percentile": 29.4751098,
+        "hv_30": null,
+        "rsi_14": 57.44,
+        "pct_off_52w_high": -19.792403868836995,
+        "price_above_ma50": true,
+        "price_above_ma200": false,
+        "earnings_date": null,
+        "days_to_earnings": null,
+        "nearest_support": 236.88,
+        "nearest_resistance": 240.71,
+        "fair_value_mid": 242.5,
+        "fair_value_upside_pct": 1.9
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_high_iv",
+          "score": 60.9,
+          "reasons": [],
+          "notes": []
+        },
+        {
+          "strategy": "condor",
+          "score": 45.9,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "CRM",
+      "profile": {
+        "price": 154.69,
+        "iv_rank": 30.0047778,
+        "iv_percentile": 19.975562399999998,
+        "hv_30": 36.77,
+        "rsi_14": 22.48,
+        "pct_off_52w_high": -41.89610487172746,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2026-12-02",
+        "days_to_earnings": -21,
+        "nearest_support": 153.53,
+        "nearest_resistance": 155.15,
+        "fair_value_mid": 203.99,
+        "fair_value_upside_pct": 31.9
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "wheel",
+          "score": 60.6,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "AMZN",
+      "profile": {
+        "price": 272.83,
+        "iv_rank": 5.1930759,
+        "iv_percentile": 7.513703200000001,
+        "hv_30": 34.66,
+        "rsi_14": 62.76,
+        "pct_off_52w_high": -3.9398633899021194,
+        "price_above_ma50": true,
+        "price_above_ma200": true,
+        "earnings_date": "2027-02-04",
+        "days_to_earnings": 43,
+        "nearest_support": 267.0,
+        "nearest_resistance": 274.67,
+        "fair_value_mid": 249.47,
+        "fair_value_upside_pct": -8.6
+      },
+      "analyst": {
+        "consensus": "Strong Buy",
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 60.4,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "MAA",
+      "profile": {
+        "price": 119.7,
+        "iv_rank": 40.9411765,
+        "iv_percentile": 51.953406,
+        "hv_30": 15.78,
+        "rsi_14": 59.5,
+        "pct_off_52w_high": -15.816864758421826,
+        "price_above_ma50": true,
+        "price_above_ma200": false,
+        "earnings_date": "2027-02-03",
+        "days_to_earnings": 42,
+        "nearest_support": 119.08,
+        "nearest_resistance": 119.72,
+        "fair_value_mid": 124.18,
+        "fair_value_upside_pct": 3.7
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "pmcc",
+          "score": 60.4,
+          "reasons": [],
+          "notes": []
+        },
+        {
+          "strategy": "cal_high_iv",
+          "score": 53.4,
+          "reasons": [],
+          "notes": []
+        },
+        {
+          "strategy": "condor",
+          "score": 41.5,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "D",
+      "profile": {
+        "price": 66.18,
+        "iv_rank": 17.7437021,
+        "iv_percentile": 4.4586268,
+        "hv_30": 19.85,
+        "rsi_14": 50.2,
+        "pct_off_52w_high": -7.685869716836366,
+        "price_above_ma50": true,
+        "price_above_ma200": true,
+        "earnings_date": "2026-10-30",
+        "days_to_earnings": -54,
+        "nearest_support": 66.11,
+        "nearest_resistance": 67.47,
+        "fair_value_mid": 61.86,
+        "fair_value_upside_pct": -6.5
+      },
+      "analyst": {
+        "consensus": "Hold",
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 60.3,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "MNST",
+      "profile": {
+        "price": 44.52,
+        "iv_rank": 41.0683906,
+        "iv_percentile": 22.9135698,
+        "hv_30": 25.86,
+        "rsi_14": 53.37,
+        "pct_off_52w_high": -10.906543926355805,
+        "price_above_ma50": true,
+        "price_above_ma200": true,
+        "earnings_date": "2026-11-05",
+        "days_to_earnings": -48,
+        "nearest_support": 44.35,
+        "nearest_resistance": 44.57,
+        "fair_value_mid": 43.41,
+        "fair_value_upside_pct": -2.5
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_high_iv",
+          "score": 60.3,
+          "reasons": [],
+          "notes": []
+        },
+        {
+          "strategy": "condor",
+          "score": 45.8,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "SO",
+      "profile": {
+        "price": 92.81,
+        "iv_rank": 17.5977654,
+        "iv_percentile": 5.3369466,
+        "hv_30": 12.62,
+        "rsi_14": 48.66,
+        "pct_off_52w_high": -6.356573504187264,
+        "price_above_ma50": true,
+        "price_above_ma200": true,
+        "earnings_date": "2026-11-05",
+        "days_to_earnings": -48,
+        "nearest_support": 92.8,
+        "nearest_resistance": 93.34,
+        "fair_value_mid": 87.67,
+        "fair_value_upside_pct": -5.5
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 60.0,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "BLDR",
+      "profile": {
+        "price": 46.57,
+        "iv_rank": 52.499113799999996,
+        "iv_percentile": 36.1468438,
+        "hv_30": 49.7,
+        "rsi_14": 31.44,
+        "pct_off_52w_high": -63.88802729528537,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2026-10-29",
+        "days_to_earnings": -55,
+        "nearest_support": 45.45,
+        "nearest_resistance": 49.67,
+        "fair_value_mid": 71.92,
+        "fair_value_upside_pct": 54.4
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "wheel",
+          "score": 59.9,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "OKE",
+      "profile": {
+        "price": 92.38,
+        "iv_rank": 14.8269105,
+        "iv_percentile": 6.6267305,
+        "hv_30": 30.93,
+        "rsi_14": 57.7,
+        "pct_off_52w_high": -5.260998871910583,
+        "price_above_ma50": true,
+        "price_above_ma200": true,
+        "earnings_date": "2026-10-27",
+        "days_to_earnings": -57,
+        "nearest_support": 91.63,
+        "nearest_resistance": 92.53,
+        "fair_value_mid": 85.13,
+        "fair_value_upside_pct": -7.8
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 59.9,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "AAPL",
+      "profile": {
+        "price": 341.54,
+        "iv_rank": 7.8330893,
+        "iv_percentile": 4.0439529,
+        "hv_30": 22.43,
+        "rsi_14": 48.95,
+        "pct_off_52w_high": -4.7414514419590565,
+        "price_above_ma50": false,
+        "price_above_ma200": true,
+        "earnings_date": "2027-02-04",
+        "days_to_earnings": 43,
+        "nearest_support": 340.99,
+        "nearest_resistance": 342.01,
+        "fair_value_mid": 319.15,
+        "fair_value_upside_pct": -6.6
+      },
+      "analyst": {
+        "consensus": "Buy",
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 59.8,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "FMC",
+      "profile": {
+        "price": 3.34,
+        "iv_rank": 28.6095932,
+        "iv_percentile": 56.7316013,
+        "hv_30": 89.93,
+        "rsi_14": 33.25,
+        "pct_off_52w_high": -81.5163254012175,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-02-03",
+        "days_to_earnings": 42,
+        "nearest_support": 3.0,
+        "nearest_resistance": 3.46,
+        "fair_value_mid": 9.33,
+        "fair_value_upside_pct": 179.3
+      },
+      "analyst": {
+        "consensus": "Hold",
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "wheel",
+          "score": 59.8,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "FLNC",
+      "profile": {
+        "price": 6.07,
+        "iv_rank": 32.2239656,
+        "iv_percentile": 29.982660100000004,
+        "hv_30": null,
+        "rsi_14": 56.65,
+        "pct_off_52w_high": -81.16661495501086,
+        "price_above_ma50": true,
+        "price_above_ma200": false,
+        "earnings_date": "2027-02-03",
+        "days_to_earnings": 42,
+        "nearest_support": 6.02,
+        "nearest_resistance": 6.26,
+        "fair_value_mid": 11.31,
+        "fair_value_upside_pct": 86.4
+      },
+      "analyst": {
+        "consensus": "Hold",
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "pmcc",
+          "score": 59.5,
+          "reasons": [],
+          "notes": []
+        },
+        {
+          "strategy": "cal_high_iv",
+          "score": 36.5,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "A",
+      "profile": {
+        "price": 184.28,
+        "iv_rank": 17.091836699999998,
+        "iv_percentile": 12.0261088,
+        "hv_30": 33.12,
+        "rsi_14": 56.23,
+        "pct_off_52w_high": -1.3807128331371146,
+        "price_above_ma50": true,
+        "price_above_ma200": true,
+        "earnings_date": "2026-11-23",
+        "days_to_earnings": -30,
+        "nearest_support": 182.99,
+        "nearest_resistance": 187.66,
+        "fair_value_mid": 158.55,
+        "fair_value_upside_pct": -14.0
+      },
+      "analyst": {
+        "consensus": "Buy",
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 59.2,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "CHRW",
+      "profile": {
+        "price": 145.38,
+        "iv_rank": 45.231273,
+        "iv_percentile": 39.3419515,
+        "hv_30": 39.18,
+        "rsi_14": 55.02,
+        "pct_off_52w_high": -30.57969630407793,
+        "price_above_ma50": true,
+        "price_above_ma200": false,
+        "earnings_date": "2027-01-27",
+        "days_to_earnings": 35,
+        "nearest_support": 144.17,
+        "nearest_resistance": 146.4,
+        "fair_value_mid": 153.2,
+        "fair_value_upside_pct": 5.4
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_high_iv",
+          "score": 58.8,
+          "reasons": [],
+          "notes": []
+        },
+        {
+          "strategy": "pmcc",
+          "score": 49.3,
+          "reasons": [],
+          "notes": []
+        },
+        {
+          "strategy": "condor",
+          "score": 36.6,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "CLX",
+      "profile": {
+        "price": 104.67,
+        "iv_rank": 35.2090862,
+        "iv_percentile": 25.0927846,
+        "hv_30": 28.1,
+        "rsi_14": 42.8,
+        "pct_off_52w_high": -17.686379364580056,
+        "price_above_ma50": true,
+        "price_above_ma200": true,
+        "earnings_date": "2027-02-02",
+        "days_to_earnings": 41,
+        "nearest_support": 103.84,
+        "nearest_resistance": 109.01,
+        "fair_value_mid": 102.65,
+        "fair_value_upside_pct": -1.9
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "pmcc",
+          "score": 58.1,
+          "reasons": [],
+          "notes": []
+        },
+        {
+          "strategy": "cal_high_iv",
+          "score": 31.0,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "ZTS",
+      "profile": {
+        "price": 82.76,
+        "iv_rank": 21.628407499999998,
+        "iv_percentile": 28.2200589,
+        "hv_30": 30.98,
+        "rsi_14": 55.33,
+        "pct_off_52w_high": -36.87261632341723,
+        "price_above_ma50": true,
+        "price_above_ma200": false,
+        "earnings_date": "2027-02-11",
+        "days_to_earnings": 50,
+        "nearest_support": 82.66,
+        "nearest_resistance": 83.53,
+        "fair_value_mid": 89.46,
+        "fair_value_upside_pct": 8.1
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "pmcc",
+          "score": 57.9,
+          "reasons": [],
+          "notes": []
+        },
+        {
+          "strategy": "cal_low_iv",
+          "score": 55.9,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "NOW",
+      "profile": {
+        "price": 78.9,
+        "iv_rank": 24.458405499999998,
+        "iv_percentile": 20.9354928,
+        "hv_30": 42.43,
+        "rsi_14": 33.1,
+        "pct_off_52w_high": -50.364871665827884,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-01-27",
+        "days_to_earnings": 35,
+        "nearest_support": 74.24,
+        "nearest_resistance": 80.0,
+        "fair_value_mid": 112.64,
+        "fair_value_upside_pct": 42.8
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "wheel",
+          "score": 56.8,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "NFLX",
+      "profile": {
+        "price": 63.2,
+        "iv_rank": 61.5105541,
+        "iv_percentile": 90.0478153,
+        "hv_30": 31.17,
+        "rsi_14": 57.61,
+        "pct_off_52w_high": -41.36747379163187,
+        "price_above_ma50": true,
+        "price_above_ma200": false,
+        "earnings_date": "2027-01-21",
+        "days_to_earnings": 29,
+        "nearest_support": 63.08,
+        "nearest_resistance": 64.56,
+        "fair_value_mid": 73.92,
+        "fair_value_upside_pct": 17.0
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "condor",
+          "score": 56.4,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "NUE",
+      "profile": {
+        "price": 269.43,
+        "iv_rank": 51.7467249,
+        "iv_percentile": 51.326725399999994,
+        "hv_30": 45.26,
+        "rsi_14": 58.28,
+        "pct_off_52w_high": -2.960561858454879,
+        "price_above_ma50": true,
+        "price_above_ma200": true,
+        "earnings_date": "2027-01-27",
+        "days_to_earnings": 35,
+        "nearest_support": 269.15,
+        "nearest_resistance": 274.3,
+        "fair_value_mid": 236.42,
+        "fair_value_upside_pct": -12.3
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_high_iv",
+          "score": 56.1,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "INDA",
+      "profile": {
+        "price": 52.29,
+        "iv_rank": 22.7449288,
+        "iv_percentile": 24.592462700000002,
+        "hv_30": 14.28,
+        "rsi_14": 50.27,
+        "pct_off_52w_high": -4.160557184750738,
+        "price_above_ma50": true,
+        "price_above_ma200": true,
+        "earnings_date": null,
+        "days_to_earnings": null,
+        "nearest_support": 52.2,
+        "nearest_resistance": 52.32,
+        "fair_value_mid": 50.39,
+        "fair_value_upside_pct": -3.6
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 56.0,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "UMAC",
+      "profile": {
+        "price": 12.09,
+        "iv_rank": 9.5629176,
+        "iv_percentile": 2.0715121,
+        "hv_30": null,
+        "rsi_14": 52.94,
+        "pct_off_52w_high": -64.50381679389314,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2026-11-05",
+        "days_to_earnings": -48,
+        "nearest_support": 11.02,
+        "nearest_resistance": 12.95,
+        "fair_value_mid": 17.03,
+        "fair_value_upside_pct": 40.8
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 55.0,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "YUM",
+      "profile": {
+        "price": 164.29,
+        "iv_rank": 21.9632768,
+        "iv_percentile": 24.449287599999998,
+        "hv_30": 18.63,
+        "rsi_14": 50.11,
+        "pct_off_52w_high": -3.6422287390029373,
+        "price_above_ma50": true,
+        "price_above_ma200": true,
+        "earnings_date": "2027-02-03",
+        "days_to_earnings": 42,
+        "nearest_support": 163.57,
+        "nearest_resistance": 165.2,
+        "fair_value_mid": 155.76,
+        "fair_value_upside_pct": -5.2
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 54.9,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "HRL",
+      "profile": {
+        "price": 18.26,
+        "iv_rank": 42.3172906,
+        "iv_percentile": 32.9134102,
+        "hv_30": 46.15,
+        "rsi_14": 30.68,
+        "pct_off_52w_high": -31.12033195020747,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2026-12-03",
+        "days_to_earnings": -20,
+        "nearest_support": 17.99,
+        "nearest_resistance": 18.83,
+        "fair_value_mid": 21.89,
+        "fair_value_upside_pct": 19.9
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "wheel",
+          "score": 54.7,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "PDD",
+      "profile": {
+        "price": 89.33,
+        "iv_rank": 16.416309000000002,
+        "iv_percentile": 9.381341599999999,
+        "hv_30": 38.43,
+        "rsi_14": 57.96,
+        "pct_off_52w_high": -27.17267242784934,
+        "price_above_ma50": true,
+        "price_above_ma200": true,
+        "earnings_date": "2026-11-19",
+        "days_to_earnings": -34,
+        "nearest_support": 88.8,
+        "nearest_resistance": 90.0,
+        "fair_value_mid": 90.04,
+        "fair_value_upside_pct": 0.8
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 54.3,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "TRMB",
+      "profile": {
+        "price": 56.67,
+        "iv_rank": 20.1834862,
+        "iv_percentile": 9.2883587,
+        "hv_30": 39.11,
+        "rsi_14": 55.73,
+        "pct_off_52w_high": -30.848078096400243,
+        "price_above_ma50": true,
+        "price_above_ma200": false,
+        "earnings_date": "2027-02-09",
+        "days_to_earnings": 48,
+        "nearest_support": 56.17,
+        "nearest_resistance": 57.09,
+        "fair_value_mid": 60.25,
+        "fair_value_upside_pct": 6.3
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 53.7,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "WMT",
+      "profile": {
+        "price": 122.94,
+        "iv_rank": 17.3869347,
+        "iv_percentile": 8.8372628,
+        "hv_30": 19.04,
+        "rsi_14": 46.61,
+        "pct_off_52w_high": -8.390461997019367,
+        "price_above_ma50": true,
+        "price_above_ma200": true,
+        "earnings_date": "2026-11-19",
+        "days_to_earnings": -34,
+        "nearest_support": 122.54,
+        "nearest_resistance": 123.1,
+        "fair_value_mid": 118.97,
+        "fair_value_upside_pct": -3.2
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 53.4,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "QQQ",
+      "profile": {
+        "price": 669.19,
+        "iv_rank": 33.1395349,
+        "iv_percentile": 34.730442000000004,
+        "hv_30": 42.6,
+        "rsi_14": 53.03,
+        "pct_off_52w_high": -11.909275202064071,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": null,
+        "days_to_earnings": null,
+        "nearest_support": 661.14,
+        "nearest_resistance": 672.17,
+        "fair_value_mid": 670.98,
+        "fair_value_upside_pct": 0.3
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "pmcc",
+          "score": 53.3,
+          "reasons": [],
+          "notes": []
+        },
+        {
+          "strategy": "cal_high_iv",
+          "score": 35.6,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "KKR",
+      "profile": {
+        "price": 92.6,
+        "iv_rank": 10.4499814,
+        "iv_percentile": 7.2908755,
+        "hv_30": 39.97,
+        "rsi_14": 50.73,
+        "pct_off_52w_high": -31.821528493594464,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-02-04",
+        "days_to_earnings": 43,
+        "nearest_support": 91.08,
+        "nearest_resistance": 92.61,
+        "fair_value_mid": 100.66,
+        "fair_value_upside_pct": 8.7
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 53.1,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "WM",
+      "profile": {
+        "price": 237.75,
+        "iv_rank": 21.4684015,
+        "iv_percentile": 21.2926736,
+        "hv_30": 12.99,
+        "rsi_14": 47.84,
+        "pct_off_52w_high": -3.8578187553075307,
+        "price_above_ma50": true,
+        "price_above_ma200": true,
+        "earnings_date": "2027-02-03",
+        "days_to_earnings": 42,
+        "nearest_support": 235.93,
+        "nearest_resistance": 241.37,
+        "fair_value_mid": 229.2,
+        "fair_value_upside_pct": -3.6
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 53.0,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "LDOS",
+      "profile": {
+        "price": 139.66,
+        "iv_rank": 42.443438900000004,
+        "iv_percentile": 55.444508400000004,
+        "hv_30": 36.61,
+        "rsi_14": 56.98,
+        "pct_off_52w_high": -29.58556014923868,
+        "price_above_ma50": true,
+        "price_above_ma200": true,
+        "earnings_date": "2026-11-03",
+        "days_to_earnings": -50,
+        "nearest_support": 139.53,
+        "nearest_resistance": 140.0,
+        "fair_value_mid": 139.22,
+        "fair_value_upside_pct": -0.3
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_high_iv",
+          "score": 52.7,
+          "reasons": [],
+          "notes": []
+        },
+        {
+          "strategy": "pmcc",
+          "score": 52.1,
+          "reasons": [],
+          "notes": []
+        },
+        {
+          "strategy": "condor",
+          "score": 31.5,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "OXY",
+      "profile": {
+        "price": 52.37,
+        "iv_rank": 6.7172676000000004,
+        "iv_percentile": 5.198319199999999,
+        "hv_30": 31.17,
+        "rsi_14": 46.6,
+        "pct_off_52w_high": -20.939009661835748,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2026-11-09",
+        "days_to_earnings": -44,
+        "nearest_support": 52.25,
+        "nearest_resistance": 52.55,
+        "fair_value_mid": 53.48,
+        "fair_value_upside_pct": 2.1
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 52.7,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "VCX",
+      "profile": {
+        "price": 17.67,
+        "iv_rank": 7.5108329000000005,
+        "iv_percentile": 10.766849200000001,
+        "hv_30": null,
+        "rsi_14": 50.5,
+        "pct_off_52w_high": -95.35,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": null,
+        "days_to_earnings": null,
+        "nearest_support": 17.14,
+        "nearest_resistance": 18.6,
+        "fair_value_mid": 197.0,
+        "fair_value_upside_pct": 1014.9
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 52.5,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "AIPO",
+      "profile": {
+        "price": 23.63,
+        "iv_rank": 54.188287599999995,
+        "iv_percentile": 66.7601592,
+        "hv_30": null,
+        "rsi_14": 53.18,
+        "pct_off_52w_high": -32.039114178889854,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": null,
+        "days_to_earnings": null,
+        "nearest_support": 23.49,
+        "nearest_resistance": 23.65,
+        "fair_value_mid": 25.97,
+        "fair_value_upside_pct": 9.9
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_high_iv",
+          "score": 52.4,
+          "reasons": [],
+          "notes": []
+        },
+        {
+          "strategy": "condor",
+          "score": 49.9,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "CPRT",
+      "profile": {
+        "price": 33.58,
+        "iv_rank": 33.9763262,
+        "iv_percentile": 33.0610864,
+        "hv_30": 44.6,
+        "rsi_14": 63.49,
+        "pct_off_52w_high": -19.162253249879637,
+        "price_above_ma50": true,
+        "price_above_ma200": true,
+        "earnings_date": "2026-12-01",
+        "days_to_earnings": -22,
+        "nearest_support": 33.43,
+        "nearest_resistance": 33.62,
+        "fair_value_mid": 32.51,
+        "fair_value_upside_pct": -3.2
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "pmcc",
+          "score": 52.4,
+          "reasons": [],
+          "notes": []
+        },
+        {
+          "strategy": "cal_high_iv",
+          "score": 27.4,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "IWM",
+      "profile": {
+        "price": 265.58,
+        "iv_rank": 8.136094700000001,
+        "iv_percentile": 8.737318700000001,
+        "hv_30": 24.46,
+        "rsi_14": 45.78,
+        "pct_off_52w_high": -12.950276967452226,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": null,
+        "days_to_earnings": null,
+        "nearest_support": 256.32,
+        "nearest_resistance": 270.06,
+        "fair_value_mid": 273.53,
+        "fair_value_upside_pct": 3.0
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 51.8,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "ADBE",
+      "profile": {
+        "price": 205.89,
+        "iv_rank": 28.943415099999996,
+        "iv_percentile": 16.572636600000003,
+        "hv_30": 36.72,
+        "rsi_14": 39.71,
+        "pct_off_52w_high": -42.41322406511341,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2026-12-09",
+        "days_to_earnings": -14,
+        "nearest_support": 200.0,
+        "nearest_resistance": 210.88,
+        "fair_value_mid": 251.24,
+        "fair_value_upside_pct": 22.0
+      },
+      "analyst": {
+        "consensus": "Hold",
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "wheel",
+          "score": 51.5,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "SRE",
+      "profile": {
+        "price": 78.73,
+        "iv_rank": 42.4465241,
+        "iv_percentile": 15.5752146,
+        "hv_30": 23.69,
+        "rsi_14": 47.84,
+        "pct_off_52w_high": -21.07268170426065,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2026-11-05",
+        "days_to_earnings": -48,
+        "nearest_support": 77.86,
+        "nearest_resistance": 79.59,
+        "fair_value_mid": 84.47,
+        "fair_value_upside_pct": 7.3
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "condor",
+          "score": 51.5,
+          "reasons": [],
+          "notes": []
+        },
+        {
+          "strategy": "cal_high_iv",
+          "score": 40.6,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "KMI",
+      "profile": {
+        "price": 33.26,
+        "iv_rank": 19.3211488,
+        "iv_percentile": 12.829389399999998,
+        "hv_30": 26.99,
+        "rsi_14": 59.61,
+        "pct_off_52w_high": -3.398199244844617,
+        "price_above_ma50": true,
+        "price_above_ma200": true,
+        "earnings_date": "2027-01-20",
+        "days_to_earnings": 28,
+        "nearest_support": 33.2,
+        "nearest_resistance": 33.8,
+        "fair_value_mid": 30.88,
+        "fair_value_upside_pct": -7.2
+      },
+      "analyst": {
+        "consensus": "Hold",
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 51.4,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "HST",
+      "profile": {
+        "price": 24.1,
+        "iv_rank": 40.7635468,
+        "iv_percentile": 31.902087499999997,
+        "hv_30": 20.6,
+        "rsi_14": 41.4,
+        "pct_off_52w_high": -7.698199923400989,
+        "price_above_ma50": false,
+        "price_above_ma200": true,
+        "earnings_date": "2027-02-10",
+        "days_to_earnings": 49,
+        "nearest_support": 23.56,
+        "nearest_resistance": 24.18,
+        "fair_value_mid": 22.85,
+        "fair_value_upside_pct": -5.2
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "double_cal",
+          "score": 51.3,
+          "reasons": [],
+          "notes": []
+        },
+        {
+          "strategy": "condor",
+          "score": 39.2,
+          "reasons": [],
+          "notes": []
+        },
+        {
+          "strategy": "cal_high_iv",
+          "score": 26.3,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "WY",
+      "profile": {
+        "price": 18.87,
+        "iv_rank": 62.9710541,
+        "iv_percentile": 59.1367544,
+        "hv_30": 26.42,
+        "rsi_14": 36.92,
+        "pct_off_52w_high": -30.369003690036898,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-01-28",
+        "days_to_earnings": 36,
+        "nearest_support": 18.26,
+        "nearest_resistance": 18.91,
+        "fair_value_mid": 21.85,
+        "fair_value_upside_pct": 15.8
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "condor",
+          "score": 51.0,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "FTV",
+      "profile": {
+        "price": 64.38,
+        "iv_rank": 19.5993031,
+        "iv_percentile": 23.6568655,
+        "hv_30": 24.73,
+        "rsi_14": 47.85,
+        "pct_off_52w_high": -5.918456817185461,
+        "price_above_ma50": true,
+        "price_above_ma200": true,
+        "earnings_date": "2027-02-03",
+        "days_to_earnings": 42,
+        "nearest_support": 64.3,
+        "nearest_resistance": 64.56,
+        "fair_value_mid": 61.38,
+        "fair_value_upside_pct": -4.7
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 50.8,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "DUK",
+      "profile": {
+        "price": 126.88,
+        "iv_rank": 21.4917826,
+        "iv_percentile": 5.4503455,
+        "hv_30": 12.26,
+        "rsi_14": 46.66,
+        "pct_off_52w_high": -4.930316199610379,
+        "price_above_ma50": true,
+        "price_above_ma200": true,
+        "earnings_date": "2027-02-09",
+        "days_to_earnings": 48,
+        "nearest_support": 126.77,
+        "nearest_resistance": 127.31,
+        "fair_value_mid": 124.55,
+        "fair_value_upside_pct": -1.8
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 50.7,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "NKE",
+      "profile": {
+        "price": 32.62,
+        "iv_rank": 20.2040145,
+        "iv_percentile": 18.9156904,
+        "hv_30": 45.6,
+        "rsi_14": 39.3,
+        "pct_off_52w_high": -50.79939668174962,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2026-12-17",
+        "days_to_earnings": -6,
+        "nearest_support": 31.97,
+        "nearest_resistance": 32.89,
+        "fair_value_mid": 42.41,
+        "fair_value_upside_pct": 30.0
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "wheel",
+          "score": 50.5,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "AEP",
+      "profile": {
+        "price": 124.81,
+        "iv_rank": 14.1453831,
+        "iv_percentile": 8.7657916,
+        "hv_30": 19.85,
+        "rsi_14": 47.88,
+        "pct_off_52w_high": -10.00793135770423,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-02-11",
+        "days_to_earnings": 50,
+        "nearest_support": 124.64,
+        "nearest_resistance": 125.49,
+        "fair_value_mid": 119.21,
+        "fair_value_upside_pct": -4.5
+      },
+      "analyst": {
+        "consensus": "Buy",
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 50.1,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "MCD",
+      "profile": {
+        "price": 283.91,
+        "iv_rank": 25.503355700000004,
+        "iv_percentile": 20.2702571,
+        "hv_30": 18.66,
+        "rsi_14": 58.09,
+        "pct_off_52w_high": -16.75658241951562,
+        "price_above_ma50": true,
+        "price_above_ma200": true,
+        "earnings_date": "2027-02-10",
+        "days_to_earnings": 49,
+        "nearest_support": 281.44,
+        "nearest_resistance": 285.1,
+        "fair_value_mid": 277.33,
+        "fair_value_upside_pct": -2.3
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 49.8,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "SYF",
+      "profile": {
+        "price": 62.69,
+        "iv_rank": 36.801909300000005,
+        "iv_percentile": 27.0824358,
+        "hv_30": 25.78,
+        "rsi_14": 36.35,
+        "pct_off_52w_high": -29.13982140838702,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-01-26",
+        "days_to_earnings": 34,
+        "nearest_support": 60.0,
+        "nearest_resistance": 63.08,
+        "fair_value_mid": 71.53,
+        "fair_value_upside_pct": 14.1
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "wheel",
+          "score": 49.8,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "LW",
+      "profile": {
+        "price": 49.68,
+        "iv_rank": 55.084954399999994,
+        "iv_percentile": 76.0134967,
+        "hv_30": 24.01,
+        "rsi_14": 39.66,
+        "pct_off_52w_high": -13.08607417774667,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-01-07",
+        "days_to_earnings": 15,
+        "nearest_support": 48.95,
+        "nearest_resistance": 50.0,
+        "fair_value_mid": 49.94,
+        "fair_value_upside_pct": 0.5
+      },
+      "analyst": {
+        "consensus": "Hold",
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "condor",
+          "score": 49.4,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "FIS",
+      "profile": {
+        "price": 24.55,
+        "iv_rank": 64.8616833,
+        "iv_percentile": 54.470280699999996,
+        "hv_30": 37.49,
+        "rsi_14": 39.33,
+        "pct_off_52w_high": -63.65116967722832,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2026-11-04",
+        "days_to_earnings": -49,
+        "nearest_support": 22.41,
+        "nearest_resistance": 25.0,
+        "fair_value_mid": 38.2,
+        "fair_value_upside_pct": 55.6
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "condor",
+          "score": 49.1,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "ALB",
+      "profile": {
+        "price": 82.91,
+        "iv_rank": 7.8978274,
+        "iv_percentile": 2.7418588,
+        "hv_30": 42.94,
+        "rsi_14": 47.79,
+        "pct_off_52w_high": -61.54809386884333,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-02-10",
+        "days_to_earnings": 49,
+        "nearest_support": 80.0,
+        "nearest_resistance": 86.87,
+        "fair_value_mid": 117.04,
+        "fair_value_upside_pct": 41.2
+      },
+      "analyst": {
+        "consensus": "Buy",
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 49.0,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "FEZ",
+      "profile": {
+        "price": 62.83,
+        "iv_rank": 41.0687593,
+        "iv_percentile": 45.4770565,
+        "hv_30": 21.64,
+        "rsi_14": 46.5,
+        "pct_off_52w_high": -12.857142857142852,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": null,
+        "days_to_earnings": null,
+        "nearest_support": 61.29,
+        "nearest_resistance": 64.38,
+        "fair_value_mid": 65.5,
+        "fair_value_upside_pct": 4.2
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "condor",
+          "score": 48.9,
+          "reasons": [],
+          "notes": []
+        },
+        {
+          "strategy": "cal_high_iv",
+          "score": 37.1,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "RDDT",
+      "profile": {
+        "price": 114.23,
+        "iv_rank": 5.513264100000001,
+        "iv_percentile": 3.3515419,
+        "hv_30": 42.8,
+        "rsi_14": 66.48,
+        "pct_off_52w_high": -55.88382960645733,
+        "price_above_ma50": true,
+        "price_above_ma200": false,
+        "earnings_date": "2027-02-04",
+        "days_to_earnings": 43,
+        "nearest_support": 110.34,
+        "nearest_resistance": 119.27,
+        "fair_value_mid": 141.86,
+        "fair_value_upside_pct": 24.2
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 48.8,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "EIX",
+      "profile": {
+        "price": 64.06,
+        "iv_rank": 24.0303295,
+        "iv_percentile": 23.616296300000002,
+        "hv_30": 22.66,
+        "rsi_14": 58.75,
+        "pct_off_52w_high": -20.303558099029605,
+        "price_above_ma50": true,
+        "price_above_ma200": true,
+        "earnings_date": "2026-10-29",
+        "days_to_earnings": -55,
+        "nearest_support": 63.72,
+        "nearest_resistance": 64.97,
+        "fair_value_mid": 99.31,
+        "fair_value_upside_pct": 55.0
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 48.7,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "ICLN",
+      "profile": {
+        "price": 14.82,
+        "iv_rank": 46.7918623,
+        "iv_percentile": 32.2330646,
+        "hv_30": 32.3,
+        "rsi_14": 47.37,
+        "pct_off_52w_high": -37.6,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": null,
+        "days_to_earnings": null,
+        "nearest_support": 14.3,
+        "nearest_resistance": 15.0,
+        "fair_value_mid": 17.05,
+        "fair_value_upside_pct": 15.1
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "condor",
+          "score": 48.7,
+          "reasons": [],
+          "notes": []
+        },
+        {
+          "strategy": "cal_high_iv",
+          "score": 40.8,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "ALL",
+      "profile": {
+        "price": 259.43,
+        "iv_rank": 34.0724316,
+        "iv_percentile": 21.846806299999997,
+        "hv_30": 24.54,
+        "rsi_14": 50.95,
+        "pct_off_52w_high": -5.699538366471595,
+        "price_above_ma50": true,
+        "price_above_ma200": true,
+        "earnings_date": "2027-02-03",
+        "days_to_earnings": 42,
+        "nearest_support": 257.67,
+        "nearest_resistance": 260.14,
+        "fair_value_mid": 243.5,
+        "fair_value_upside_pct": -6.1
+      },
+      "analyst": {
+        "consensus": "Hold",
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_high_iv",
+          "score": 48.6,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "BAC",
+      "profile": {
+        "price": 46.53,
+        "iv_rank": 46.7362924,
+        "iv_percentile": 60.7019352,
+        "hv_30": 24.18,
+        "rsi_14": 44.11,
+        "pct_off_52w_high": -28.20552383891375,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-01-15",
+        "days_to_earnings": 23,
+        "nearest_support": 46.12,
+        "nearest_resistance": 46.88,
+        "fair_value_mid": 52.4,
+        "fair_value_upside_pct": 12.6
+      },
+      "analyst": {
+        "consensus": "Strong Buy",
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "condor",
+          "score": 48.6,
+          "reasons": [],
+          "notes": []
+        },
+        {
+          "strategy": "cal_high_iv",
+          "score": 36.8,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "GM",
+      "profile": {
+        "price": 89.3,
+        "iv_rank": 16.2068966,
+        "iv_percentile": 15.3475679,
+        "hv_30": 43.5,
+        "rsi_14": 59.81,
+        "pct_off_52w_high": -3.3863464243211183,
+        "price_above_ma50": true,
+        "price_above_ma200": true,
+        "earnings_date": "2027-01-27",
+        "days_to_earnings": 35,
+        "nearest_support": 88.02,
+        "nearest_resistance": 90.0,
+        "fair_value_mid": 82.01,
+        "fair_value_upside_pct": -8.2
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 48.5,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "TAP",
+      "profile": {
+        "price": 36.06,
+        "iv_rank": 27.819083,
+        "iv_percentile": 18.688171,
+        "hv_30": 22.96,
+        "rsi_14": 32.15,
+        "pct_off_52w_high": -33.688856197131294,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2026-11-05",
+        "days_to_earnings": -48,
+        "nearest_support": 35.93,
+        "nearest_resistance": 37.96,
+        "fair_value_mid": 41.64,
+        "fair_value_upside_pct": 15.5
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "wheel",
+          "score": 48.4,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "GLD",
+      "profile": {
+        "price": 329.68,
+        "iv_rank": 33.0814153,
+        "iv_percentile": 32.3840795,
+        "hv_30": 30.2,
+        "rsi_14": 39.9,
+        "pct_off_52w_high": -33.51885460778382,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": null,
+        "days_to_earnings": null,
+        "nearest_support": 325.0,
+        "nearest_resistance": 350.0,
+        "fair_value_mid": 378.96,
+        "fair_value_upside_pct": 14.9
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "wheel",
+          "score": 48.3,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "IR",
+      "profile": {
+        "price": 84.12,
+        "iv_rank": 22.9816741,
+        "iv_percentile": 22.825066,
+        "hv_30": 36.95,
+        "rsi_14": 50.64,
+        "pct_off_52w_high": -14.823815309842042,
+        "price_above_ma50": true,
+        "price_above_ma200": true,
+        "earnings_date": "2027-02-11",
+        "days_to_earnings": 50,
+        "nearest_support": 83.2,
+        "nearest_resistance": 85.1,
+        "fair_value_mid": 82.08,
+        "fair_value_upside_pct": -2.4
+      },
+      "analyst": {
+        "consensus": "Buy",
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 47.4,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "CFG",
+      "profile": {
+        "price": 54.75,
+        "iv_rank": 46.5053763,
+        "iv_percentile": 48.3672272,
+        "hv_30": 27.47,
+        "rsi_14": 33.25,
+        "pct_off_52w_high": -26.73625050180651,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-01-15",
+        "days_to_earnings": 23,
+        "nearest_support": 52.53,
+        "nearest_resistance": 55.49,
+        "fair_value_mid": 62.55,
+        "fair_value_upside_pct": 14.2
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "wheel",
+          "score": 47.2,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "MO",
+      "profile": {
+        "price": 76.4,
+        "iv_rank": 28.1385281,
+        "iv_percentile": 20.037750600000003,
+        "hv_30": 23.62,
+        "rsi_14": 50.93,
+        "pct_off_52w_high": -3.6326942482341007,
+        "price_above_ma50": true,
+        "price_above_ma200": true,
+        "earnings_date": "2027-02-04",
+        "days_to_earnings": 43,
+        "nearest_support": 76.09,
+        "nearest_resistance": 77.06,
+        "fair_value_mid": 71.03,
+        "fair_value_upside_pct": -7.0
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 46.5,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "KR",
+      "profile": {
+        "price": 68.23,
+        "iv_rank": 26.568825899999997,
+        "iv_percentile": 14.4725392,
+        "hv_30": 32.23,
+        "rsi_14": 51.46,
+        "pct_off_52w_high": -9.748677248677238,
+        "price_above_ma50": true,
+        "price_above_ma200": true,
+        "earnings_date": "2026-12-03",
+        "days_to_earnings": -20,
+        "nearest_support": 66.75,
+        "nearest_resistance": 68.56,
+        "fair_value_mid": 65.23,
+        "fair_value_upside_pct": -4.4
+      },
+      "analyst": {
+        "consensus": "Buy",
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 46.2,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "WFC",
+      "profile": {
+        "price": 78.3,
+        "iv_rank": 41.1222445,
+        "iv_percentile": 48.867179,
+        "hv_30": 25.73,
+        "rsi_14": 46.53,
+        "pct_off_52w_high": -18.767507002801125,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-01-14",
+        "days_to_earnings": 22,
+        "nearest_support": 78.08,
+        "nearest_resistance": 78.44,
+        "fair_value_mid": 82.77,
+        "fair_value_upside_pct": 5.7
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "condor",
+          "score": 45.8,
+          "reasons": [],
+          "notes": []
+        },
+        {
+          "strategy": "cal_high_iv",
+          "score": 35.8,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "MKC",
+      "profile": {
+        "price": 46.62,
+        "iv_rank": 46.2089301,
+        "iv_percentile": 53.183104199999995,
+        "hv_30": 28.0,
+        "rsi_14": 44.44,
+        "pct_off_52w_high": -34.93370551290999,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-01-28",
+        "days_to_earnings": 36,
+        "nearest_support": 46.49,
+        "nearest_resistance": 46.76,
+        "fair_value_mid": 52.41,
+        "fair_value_upside_pct": 12.4
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "condor",
+          "score": 45.6,
+          "reasons": [],
+          "notes": []
+        },
+        {
+          "strategy": "cal_high_iv",
+          "score": 35.5,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "AXP",
+      "profile": {
+        "price": 300.29,
+        "iv_rank": 8.8107639,
+        "iv_percentile": 7.1188311,
+        "hv_30": 27.01,
+        "rsi_14": 43.72,
+        "pct_off_52w_high": -21.70977161330691,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-01-29",
+        "days_to_earnings": 37,
+        "nearest_support": 300.13,
+        "nearest_resistance": 303.04,
+        "fair_value_mid": 322.22,
+        "fair_value_upside_pct": 7.3
+      },
+      "analyst": {
+        "consensus": "Hold",
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 45.4,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "CPB",
+      "profile": {
+        "price": 19.9,
+        "iv_rank": 55.8713538,
+        "iv_percentile": 34.6293956,
+        "hv_30": 32.51,
+        "rsi_14": 31.55,
+        "pct_off_52w_high": -32.519498134961005,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2026-12-09",
+        "days_to_earnings": -14,
+        "nearest_support": 19.66,
+        "nearest_resistance": 20.0,
+        "fair_value_mid": 22.97,
+        "fair_value_upside_pct": 15.4
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "wheel",
+          "score": 45.1,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "CNP",
+      "profile": {
+        "price": 40.13,
+        "iv_rank": 19.1983122,
+        "iv_percentile": 21.9622263,
+        "hv_30": 20.96,
+        "rsi_14": 48.66,
+        "pct_off_52w_high": -10.901420959147417,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2026-10-27",
+        "days_to_earnings": -57,
+        "nearest_support": 40.08,
+        "nearest_resistance": 40.18,
+        "fair_value_mid": 37.62,
+        "fair_value_upside_pct": -6.3
+      },
+      "analyst": {
+        "consensus": "Hold",
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 44.6,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "AA",
+      "profile": {
+        "price": 36.11,
+        "iv_rank": 11.6491794,
+        "iv_percentile": 8.7220808,
+        "hv_30": 46.91,
+        "rsi_14": 48.39,
+        "pct_off_52w_high": -56.90416517484187,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-01-21",
+        "days_to_earnings": 29,
+        "nearest_support": 35.0,
+        "nearest_resistance": 37.91,
+        "fair_value_mid": 47.21,
+        "fair_value_upside_pct": 30.7
+      },
+      "analyst": {
+        "consensus": "Buy",
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 43.7,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "SYY",
+      "profile": {
+        "price": 77.24,
+        "iv_rank": 44.8383733,
+        "iv_percentile": 63.9808015,
+        "hv_30": 27.23,
+        "rsi_14": 43.98,
+        "pct_off_52w_high": -15.26985519964897,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-01-26",
+        "days_to_earnings": 34,
+        "nearest_support": 76.74,
+        "nearest_resistance": 78.82,
+        "fair_value_mid": 79.66,
+        "fair_value_upside_pct": 3.1
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "condor",
+          "score": 43.7,
+          "reasons": [],
+          "notes": []
+        },
+        {
+          "strategy": "cal_high_iv",
+          "score": 33.5,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "IBM",
+      "profile": {
+        "price": 280.76,
+        "iv_rank": 12.9374337,
+        "iv_percentile": 15.5946937,
+        "hv_30": 43.72,
+        "rsi_14": 64.11,
+        "pct_off_52w_high": -14.722230659417438,
+        "price_above_ma50": true,
+        "price_above_ma200": true,
+        "earnings_date": "2027-01-27",
+        "days_to_earnings": 35,
+        "nearest_support": 275.0,
+        "nearest_resistance": 290.34,
+        "fair_value_mid": 256.03,
+        "fair_value_upside_pct": -8.8
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 43.6,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "TFC",
+      "profile": {
+        "price": 42.19,
+        "iv_rank": 32.1844434,
+        "iv_percentile": 41.3664338,
+        "hv_30": 25.57,
+        "rsi_14": 35.22,
+        "pct_off_52w_high": -24.404228632861503,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-01-20",
+        "days_to_earnings": 28,
+        "nearest_support": 40.0,
+        "nearest_resistance": 42.79,
+        "fair_value_mid": 47.5,
+        "fair_value_upside_pct": 12.6
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "wheel",
+          "score": 43.6,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "TROW",
+      "profile": {
+        "price": 93.99,
+        "iv_rank": 48.7160121,
+        "iv_percentile": 31.6480083,
+        "hv_30": 27.48,
+        "rsi_14": 32.46,
+        "pct_off_52w_high": -22.756410256410263,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-02-03",
+        "days_to_earnings": 42,
+        "nearest_support": 91.7,
+        "nearest_resistance": 97.47,
+        "fair_value_mid": 103.77,
+        "fair_value_upside_pct": 10.4
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "wheel",
+          "score": 43.2,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "JPM",
+      "profile": {
+        "price": 307.5,
+        "iv_rank": 42.1860465,
+        "iv_percentile": 54.682747899999995,
+        "hv_30": 25.0,
+        "rsi_14": 44.27,
+        "pct_off_52w_high": -15.794950435401722,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-01-14",
+        "days_to_earnings": 22,
+        "nearest_support": 300.0,
+        "nearest_resistance": 309.18,
+        "fair_value_mid": 323.63,
+        "fair_value_upside_pct": 5.2
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "condor",
+          "score": 43.0,
+          "reasons": [],
+          "notes": []
+        },
+        {
+          "strategy": "cal_high_iv",
+          "score": 32.2,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "RF",
+      "profile": {
+        "price": 24.17,
+        "iv_rank": 27.425491400000002,
+        "iv_percentile": 25.660954699999998,
+        "hv_30": 25.01,
+        "rsi_14": 31.3,
+        "pct_off_52w_high": -25.401234567901227,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-01-22",
+        "days_to_earnings": 30,
+        "nearest_support": 23.17,
+        "nearest_resistance": 24.72,
+        "fair_value_mid": 27.54,
+        "fair_value_upside_pct": 13.9
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "wheel",
+          "score": 42.7,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "ASHR",
+      "profile": {
+        "price": 28.91,
+        "iv_rank": 48.181818199999995,
+        "iv_percentile": 42.1539169,
+        "hv_30": 22.53,
+        "rsi_14": 34.45,
+        "pct_off_52w_high": -22.493297587131362,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": null,
+        "days_to_earnings": null,
+        "nearest_support": 25.0,
+        "nearest_resistance": 29.05,
+        "fair_value_mid": 32.08,
+        "fair_value_upside_pct": 11.0
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "wheel",
+          "score": 42.4,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "BRO",
+      "profile": {
+        "price": 72.5,
+        "iv_rank": 23.5272045,
+        "iv_percentile": 13.3901655,
+        "hv_30": 30.97,
+        "rsi_14": 47.53,
+        "pct_off_52w_high": -10.338857284194903,
+        "price_above_ma50": true,
+        "price_above_ma200": true,
+        "earnings_date": "2027-01-25",
+        "days_to_earnings": 33,
+        "nearest_support": 72.03,
+        "nearest_resistance": 74.19,
+        "fair_value_mid": 70.53,
+        "fair_value_upside_pct": -2.7
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 42.4,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "RGTI",
+      "profile": {
+        "price": 11.39,
+        "iv_rank": 34.5242127,
+        "iv_percentile": 17.7179887,
+        "hv_30": null,
+        "rsi_14": 52.9,
+        "pct_off_52w_high": -57.861635220125784,
+        "price_above_ma50": true,
+        "price_above_ma200": false,
+        "earnings_date": "2026-11-10",
+        "days_to_earnings": -43,
+        "nearest_support": 11.33,
+        "nearest_resistance": 11.66,
+        "fair_value_mid": 14.59,
+        "fair_value_upside_pct": 28.1
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_high_iv",
+          "score": 42.2,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "WMB",
+      "profile": {
+        "price": 73.57,
+        "iv_rank": 35.8928571,
+        "iv_percentile": 18.7883663,
+        "hv_30": 31.83,
+        "rsi_14": 59.72,
+        "pct_off_52w_high": -7.342569269521427,
+        "price_above_ma50": true,
+        "price_above_ma200": true,
+        "earnings_date": "2027-02-09",
+        "days_to_earnings": 48,
+        "nearest_support": 73.26,
+        "nearest_resistance": 74.75,
+        "fair_value_mid": 63.06,
+        "fair_value_upside_pct": -14.3
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_high_iv",
+          "score": 42.1,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "TGT",
+      "profile": {
+        "price": 160.64,
+        "iv_rank": 9.3763258,
+        "iv_percentile": 16.625245,
+        "hv_30": 35.26,
+        "rsi_14": 43.98,
+        "pct_off_52w_high": -10.106323447118076,
+        "price_above_ma50": false,
+        "price_above_ma200": true,
+        "earnings_date": "2026-11-18",
+        "days_to_earnings": -35,
+        "nearest_support": 160.18,
+        "nearest_resistance": 163.21,
+        "fair_value_mid": 147.87,
+        "fair_value_upside_pct": -8.0
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 41.9,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "KDP",
+      "profile": {
+        "price": 32.81,
+        "iv_rank": 46.741706199999996,
+        "iv_percentile": 29.406459899999998,
+        "hv_30": 25.06,
+        "rsi_14": 41.03,
+        "pct_off_52w_high": -14.222222222222216,
+        "price_above_ma50": false,
+        "price_above_ma200": true,
+        "earnings_date": "2026-11-03",
+        "days_to_earnings": -50,
+        "nearest_support": 32.14,
+        "nearest_resistance": 33.03,
+        "fair_value_mid": 32.46,
+        "fair_value_upside_pct": -1.1
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "condor",
+          "score": 41.7,
+          "reasons": [],
+          "notes": []
+        },
+        {
+          "strategy": "cal_high_iv",
+          "score": 29.8,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "SWK",
+      "profile": {
+        "price": 100.36,
+        "iv_rank": 7.6846307000000005,
+        "iv_percentile": 5.2820587,
+        "hv_30": 34.88,
+        "rsi_14": 42.77,
+        "pct_off_52w_high": -15.186343277275416,
+        "price_above_ma50": false,
+        "price_above_ma200": true,
+        "earnings_date": "2027-02-03",
+        "days_to_earnings": 42,
+        "nearest_support": 100.0,
+        "nearest_resistance": 101.27,
+        "fair_value_mid": 95.55,
+        "fair_value_upside_pct": -4.8
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 41.7,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "CARR",
+      "profile": {
+        "price": 49.87,
+        "iv_rank": 22.5128445,
+        "iv_percentile": 7.621099300000001,
+        "hv_30": 36.79,
+        "rsi_14": 39.8,
+        "pct_off_52w_high": -34.381578947368425,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-02-04",
+        "days_to_earnings": 43,
+        "nearest_support": 49.74,
+        "nearest_resistance": 49.99,
+        "fair_value_mid": 58.14,
+        "fair_value_upside_pct": 16.6
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "wheel",
+          "score": 41.1,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "ADM",
+      "profile": {
+        "price": 61.63,
+        "iv_rank": 20.3355705,
+        "iv_percentile": 4.8224298,
+        "hv_30": 23.11,
+        "rsi_14": 30.67,
+        "pct_off_52w_high": -30.037461686911115,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-02-02",
+        "days_to_earnings": 41,
+        "nearest_support": 60.51,
+        "nearest_resistance": 62.4,
+        "fair_value_mid": 71.95,
+        "fair_value_upside_pct": 16.8
+      },
+      "analyst": {
+        "consensus": "Hold",
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "wheel",
+          "score": 40.9,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "CVX",
+      "profile": {
+        "price": 208.29,
+        "iv_rank": 24.4700182,
+        "iv_percentile": 5.1971877,
+        "hv_30": 27.89,
+        "rsi_14": 51.51,
+        "pct_off_52w_high": -11.5616508152174,
+        "price_above_ma50": false,
+        "price_above_ma200": true,
+        "earnings_date": "2027-01-29",
+        "days_to_earnings": 37,
+        "nearest_support": 205.68,
+        "nearest_resistance": 208.98,
+        "fair_value_mid": 189.8,
+        "fair_value_upside_pct": -8.9
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 40.9,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "DVN",
+      "profile": {
+        "price": 42.74,
+        "iv_rank": 21.718088299999998,
+        "iv_percentile": 3.0725423000000003,
+        "hv_30": 31.44,
+        "rsi_14": 50.07,
+        "pct_off_52w_high": -18.044103547459244,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2026-11-05",
+        "days_to_earnings": -48,
+        "nearest_support": 42.22,
+        "nearest_resistance": 44.03,
+        "fair_value_mid": 46.15,
+        "fair_value_upside_pct": 8.0
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 40.0,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "RSP",
+      "profile": {
+        "price": 214.52,
+        "iv_rank": 36.8446139,
+        "iv_percentile": 29.423589500000002,
+        "hv_30": 18.79,
+        "rsi_14": 49.25,
+        "pct_off_52w_high": -3.944834997537278,
+        "price_above_ma50": false,
+        "price_above_ma200": true,
+        "earnings_date": null,
+        "days_to_earnings": null,
+        "nearest_support": 212.79,
+        "nearest_resistance": 214.75,
+        "fair_value_mid": 210.42,
+        "fair_value_upside_pct": -1.9
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_high_iv",
+          "score": 39.8,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "XOM",
+      "profile": {
+        "price": 158.67,
+        "iv_rank": 39.430894300000006,
+        "iv_percentile": 17.611670200000002,
+        "hv_30": 28.21,
+        "rsi_14": 49.49,
+        "pct_off_52w_high": -15.263017356475306,
+        "price_above_ma50": false,
+        "price_above_ma200": true,
+        "earnings_date": "2027-01-29",
+        "days_to_earnings": 37,
+        "nearest_support": 156.67,
+        "nearest_resistance": 159.59,
+        "fair_value_mid": 144.25,
+        "fair_value_upside_pct": -9.1
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_high_iv",
+          "score": 39.5,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "QBTS",
+      "profile": {
+        "price": 9.38,
+        "iv_rank": 40.5528278,
+        "iv_percentile": 24.9232978,
+        "hv_30": null,
+        "rsi_14": 49.25,
+        "pct_off_52w_high": -70.86051568810188,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2026-11-10",
+        "days_to_earnings": -43,
+        "nearest_support": 9.0,
+        "nearest_resistance": 10.0,
+        "fair_value_mid": 15.28,
+        "fair_value_upside_pct": 62.9
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "condor",
+          "score": 39.1,
+          "reasons": [],
+          "notes": []
+        },
+        {
+          "strategy": "cal_high_iv",
+          "score": 30.4,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "NEM",
+      "profile": {
+        "price": 106.51,
+        "iv_rank": 13.5222382,
+        "iv_percentile": 6.6942878,
+        "hv_30": 48.64,
+        "rsi_14": 47.63,
+        "pct_off_52w_high": -21.185437324256316,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2026-10-22",
+        "days_to_earnings": -62,
+        "nearest_support": 104.51,
+        "nearest_resistance": 106.96,
+        "fair_value_mid": 109.53,
+        "fair_value_upside_pct": 2.8
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 38.9,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "VFC",
+      "profile": {
+        "price": 17.39,
+        "iv_rank": 30.631092900000002,
+        "iv_percentile": 12.9804957,
+        "hv_30": 47.8,
+        "rsi_14": 38.81,
+        "pct_off_52w_high": -21.84269662921348,
+        "price_above_ma50": false,
+        "price_above_ma200": true,
+        "earnings_date": "2027-01-27",
+        "days_to_earnings": 35,
+        "nearest_support": 17.19,
+        "nearest_resistance": 17.55,
+        "fair_value_mid": 17.54,
+        "fair_value_upside_pct": 0.9
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "wheel",
+          "score": 38.9,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "LUV",
+      "profile": {
+        "price": 41.45,
+        "iv_rank": 5.137931,
+        "iv_percentile": 6.4423965,
+        "hv_30": 43.74,
+        "rsi_14": 41.36,
+        "pct_off_52w_high": -24.36131386861313,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-01-27",
+        "days_to_earnings": 35,
+        "nearest_support": 41.25,
+        "nearest_resistance": 42.0,
+        "fair_value_mid": 43.58,
+        "fair_value_upside_pct": 5.1
+      },
+      "analyst": {
+        "consensus": "Hold",
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 38.6,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "TJX",
+      "profile": {
+        "price": 137.51,
+        "iv_rank": 39.064327500000005,
+        "iv_percentile": 36.1660863,
+        "hv_30": 29.21,
+        "rsi_14": 49.08,
+        "pct_off_52w_high": -18.348079092690462,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2026-11-18",
+        "days_to_earnings": -35,
+        "nearest_support": 134.09,
+        "nearest_resistance": 138.01,
+        "fair_value_mid": 142.83,
+        "fair_value_upside_pct": 3.9
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_high_iv",
+          "score": 37.9,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "KEY",
+      "profile": {
+        "price": 17.9,
+        "iv_rank": 22.1331195,
+        "iv_percentile": 27.014779700000002,
+        "hv_30": 25.93,
+        "rsi_14": 33.18,
+        "pct_off_52w_high": -25.385577323884956,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-01-19",
+        "days_to_earnings": 27,
+        "nearest_support": 17.16,
+        "nearest_resistance": 18.73,
+        "fair_value_mid": 20.4,
+        "fair_value_upside_pct": 14.0
+      },
+      "analyst": {
+        "consensus": "Buy",
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "wheel",
+          "score": 37.8,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "BX",
+      "profile": {
+        "price": 114.26,
+        "iv_rank": 16.368022099999997,
+        "iv_percentile": 9.904649599999999,
+        "hv_30": 38.59,
+        "rsi_14": 46.86,
+        "pct_off_52w_high": -30.116207951070333,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-02-04",
+        "days_to_earnings": 43,
+        "nearest_support": 112.7,
+        "nearest_resistance": 115.98,
+        "fair_value_mid": 124.91,
+        "fair_value_upside_pct": 9.3
+      },
+      "analyst": {
+        "consensus": "Buy",
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 37.4,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "BA",
+      "profile": {
+        "price": 161.02,
+        "iv_rank": 17.4619822,
+        "iv_percentile": 20.766749,
+        "hv_30": 35.93,
+        "rsi_14": 46.87,
+        "pct_off_52w_high": -36.14118580210192,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-01-26",
+        "days_to_earnings": 34,
+        "nearest_support": 160.0,
+        "nearest_resistance": 165.01,
+        "fair_value_mid": 190.75,
+        "fair_value_upside_pct": 18.5
+      },
+      "analyst": {
+        "consensus": "Strong Buy",
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 37.1,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "MGM",
+      "profile": {
+        "price": 32.49,
+        "iv_rank": 40.290290299999995,
+        "iv_percentile": 27.0539296,
+        "hv_30": 33.22,
+        "rsi_14": 45.61,
+        "pct_off_52w_high": -35.90451765634246,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-02-04",
+        "days_to_earnings": 43,
+        "nearest_support": 32.33,
+        "nearest_resistance": 33.37,
+        "fair_value_mid": 36.33,
+        "fair_value_upside_pct": 11.8
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "condor",
+          "score": 37.0,
+          "reasons": [],
+          "notes": []
+        },
+        {
+          "strategy": "cal_high_iv",
+          "score": 30.2,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "FMCC",
+      "profile": {
+        "price": 3.7,
+        "iv_rank": null,
+        "iv_percentile": null,
+        "hv_30": null,
+        "rsi_14": 51.57,
+        "pct_off_52w_high": -64.59330143540669,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-02-11",
+        "days_to_earnings": 50,
+        "nearest_support": 3.64,
+        "nearest_resistance": 3.71,
+        "fair_value_mid": 5.17,
+        "fair_value_upside_pct": 39.9
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "condor",
+          "score": 36.9,
+          "reasons": [],
+          "notes": []
+        },
+        {
+          "strategy": "cal_high_iv",
+          "score": 24.8,
+          "reasons": [],
+          "notes": []
+        },
+        {
+          "strategy": "cal_low_iv",
+          "score": 24.8,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "ORLY",
+      "profile": {
+        "price": 88.13,
+        "iv_rank": 16.098081,
+        "iv_percentile": 19.5870003,
+        "hv_30": 25.69,
+        "rsi_14": 44.02,
+        "pct_off_52w_high": -13.061063430995373,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-02-03",
+        "days_to_earnings": 42,
+        "nearest_support": 87.11,
+        "nearest_resistance": 88.45,
+        "fair_value_mid": 90.61,
+        "fair_value_upside_pct": 2.8
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 36.9,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "FNMA",
+      "profile": {
+        "price": 3.76,
+        "iv_rank": null,
+        "iv_percentile": null,
+        "hv_30": null,
+        "rsi_14": 48.03,
+        "pct_off_52w_high": -66.57777777777778,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-02-10",
+        "days_to_earnings": 49,
+        "nearest_support": 3.6,
+        "nearest_resistance": 3.83,
+        "fair_value_mid": 5.63,
+        "fair_value_upside_pct": 49.7
+      },
+      "analyst": {
+        "consensus": "Hold",
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "condor",
+          "score": 36.1,
+          "reasons": [],
+          "notes": []
+        },
+        {
+          "strategy": "cal_high_iv",
+          "score": 17.2,
+          "reasons": [],
+          "notes": []
+        },
+        {
+          "strategy": "cal_low_iv",
+          "score": 17.2,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "ZION",
+      "profile": {
+        "price": 55.61,
+        "iv_rank": 20.360219299999997,
+        "iv_percentile": 19.7335283,
+        "hv_30": 23.84,
+        "rsi_14": 32.23,
+        "pct_off_52w_high": -24.144045832764974,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-01-19",
+        "days_to_earnings": 27,
+        "nearest_support": 53.09,
+        "nearest_resistance": 57.77,
+        "fair_value_mid": 62.47,
+        "fair_value_upside_pct": 12.3
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "wheel",
+          "score": 36.1,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "AZN",
+      "profile": {
+        "price": 175.61,
+        "iv_rank": 14.982778399999999,
+        "iv_percentile": 19.052749499999997,
+        "hv_30": 24.22,
+        "rsi_14": 42.6,
+        "pct_off_52w_high": -16.168607981668885,
+        "price_above_ma50": false,
+        "price_above_ma200": true,
+        "earnings_date": "2027-02-09",
+        "days_to_earnings": 48,
+        "nearest_support": 174.82,
+        "nearest_resistance": 178.04,
+        "fair_value_mid": 177.56,
+        "fair_value_upside_pct": 1.1
+      },
+      "analyst": {
+        "consensus": "Buy",
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 35.9,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "SPG",
+      "profile": {
+        "price": 221.59,
+        "iv_rank": 18.4418146,
+        "iv_percentile": 15.2892759,
+        "hv_30": 18.27,
+        "rsi_14": 43.64,
+        "pct_off_52w_high": -6.383607942543298,
+        "price_above_ma50": false,
+        "price_above_ma200": true,
+        "earnings_date": "2027-02-01",
+        "days_to_earnings": 40,
+        "nearest_support": 216.03,
+        "nearest_resistance": 223.01,
+        "fair_value_mid": 213.48,
+        "fair_value_upside_pct": -3.7
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 35.9,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "GOOGL",
+      "profile": {
+        "price": 289.92,
+        "iv_rank": 26.926782300000003,
+        "iv_percentile": 29.200895199999998,
+        "hv_30": 46.31,
+        "rsi_14": 54.01,
+        "pct_off_52w_high": -27.991654661964134,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-02-03",
+        "days_to_earnings": 42,
+        "nearest_support": 277.0,
+        "nearest_resistance": 294.59,
+        "fair_value_mid": 314.33,
+        "fair_value_upside_pct": 8.4
+      },
+      "analyst": {
+        "consensus": "Strong Buy",
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 35.6,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "CGNX",
+      "profile": {
+        "price": 48.64,
+        "iv_rank": 15.8625248,
+        "iv_percentile": 17.5573093,
+        "hv_30": null,
+        "rsi_14": 47.77,
+        "pct_off_52w_high": -32.83623308478321,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-02-10",
+        "days_to_earnings": 49,
+        "nearest_support": 47.7,
+        "nearest_resistance": 50.0,
+        "fair_value_mid": 53.67,
+        "fair_value_upside_pct": 10.3
+      },
+      "analyst": {
+        "consensus": "Buy",
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 35.5,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "DECK",
+      "profile": {
+        "price": 75.24,
+        "iv_rank": 8.8519637,
+        "iv_percentile": 15.9557745,
+        "hv_30": 42.24,
+        "rsi_14": 41.72,
+        "pct_off_52w_high": -37.78733256160079,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-02-04",
+        "days_to_earnings": 43,
+        "nearest_support": 71.44,
+        "nearest_resistance": 77.59,
+        "fair_value_mid": 90.3,
+        "fair_value_upside_pct": 20.0
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 35.0,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "CVS",
+      "profile": {
+        "price": 79.17,
+        "iv_rank": 12.4087591,
+        "iv_percentile": 12.3064046,
+        "hv_30": 26.84,
+        "rsi_14": 40.99,
+        "pct_off_52w_high": -28.41772151898734,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-02-09",
+        "days_to_earnings": 48,
+        "nearest_support": 77.52,
+        "nearest_resistance": 79.56,
+        "fair_value_mid": 87.25,
+        "fair_value_upside_pct": 10.2
+      },
+      "analyst": {
+        "consensus": "Strong Buy",
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 34.8,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "CMCSA",
+      "profile": {
+        "price": 26.93,
+        "iv_rank": 34.4541686,
+        "iv_percentile": 16.9427136,
+        "hv_30": 40.6,
+        "rsi_14": 61.11,
+        "pct_off_52w_high": -17.087438423645313,
+        "price_above_ma50": true,
+        "price_above_ma200": true,
+        "earnings_date": "2027-01-28",
+        "days_to_earnings": 36,
+        "nearest_support": 26.02,
+        "nearest_resistance": 27.26,
+        "fair_value_mid": 25.59,
+        "fair_value_upside_pct": -5.0
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_high_iv",
+          "score": 34.5,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "NVR",
+      "profile": {
+        "price": 4804.88,
+        "iv_rank": null,
+        "iv_percentile": 0.0,
+        "hv_30": null,
+        "rsi_14": 27.84,
+        "pct_off_52w_high": -40.66034764889314,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-01-27",
+        "days_to_earnings": 35,
+        "nearest_support": 4800.0,
+        "nearest_resistance": 4850.0,
+        "fair_value_mid": 6129.4,
+        "fair_value_upside_pct": 27.6
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "wheel",
+          "score": 34.5,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "IVZ",
+      "profile": {
+        "price": 27.92,
+        "iv_rank": 20.6782465,
+        "iv_percentile": 17.492740100000002,
+        "hv_30": 40.31,
+        "rsi_14": 48.26,
+        "pct_off_52w_high": -16.181326928850197,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-01-26",
+        "days_to_earnings": 34,
+        "nearest_support": 27.86,
+        "nearest_resistance": 28.04,
+        "fair_value_mid": 28.16,
+        "fair_value_upside_pct": 0.9
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 34.0,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "BKR",
+      "profile": {
+        "price": 47.75,
+        "iv_rank": 24.4702321,
+        "iv_percentile": 20.8205668,
+        "hv_30": 37.22,
+        "rsi_14": 49.98,
+        "pct_off_52w_high": -31.462609444524187,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-01-25",
+        "days_to_earnings": 33,
+        "nearest_support": 46.03,
+        "nearest_resistance": 49.73,
+        "fair_value_mid": 47.69,
+        "fair_value_upside_pct": -0.1
+      },
+      "analyst": {
+        "consensus": "Strong Buy",
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 33.9,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "XYL",
+      "profile": {
+        "price": 96.74,
+        "iv_rank": 29.1510612,
+        "iv_percentile": 23.2165492,
+        "hv_30": 27.38,
+        "rsi_14": 50.76,
+        "pct_off_52w_high": -33.79867241497297,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-02-09",
+        "days_to_earnings": 48,
+        "nearest_support": 93.31,
+        "nearest_resistance": 97.57,
+        "fair_value_mid": 108.78,
+        "fair_value_upside_pct": 12.4
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 33.2,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "HAL",
+      "profile": {
+        "price": 30.33,
+        "iv_rank": 21.2631579,
+        "iv_percentile": 2.8395048,
+        "hv_30": 44.66,
+        "rsi_14": 48.77,
+        "pct_off_52w_high": -29.432294090274546,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-01-26",
+        "days_to_earnings": 34,
+        "nearest_support": 30.2,
+        "nearest_resistance": 30.8,
+        "fair_value_mid": 32.5,
+        "fair_value_upside_pct": 7.2
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 32.6,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "DAL",
+      "profile": {
+        "price": 82.29,
+        "iv_rank": 23.0862697,
+        "iv_percentile": 21.6012667,
+        "hv_30": 44.25,
+        "rsi_14": 49.77,
+        "pct_off_52w_high": -12.139654067905179,
+        "price_above_ma50": false,
+        "price_above_ma200": true,
+        "earnings_date": "2027-01-12",
+        "days_to_earnings": 20,
+        "nearest_support": 80.64,
+        "nearest_resistance": 82.63,
+        "fair_value_mid": 79.12,
+        "fair_value_upside_pct": -3.9
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 32.5,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "GOOG",
+      "profile": {
+        "price": 286.02,
+        "iv_rank": 29.620379600000003,
+        "iv_percentile": 30.2295288,
+        "hv_30": 44.72,
+        "rsi_14": 53.87,
+        "pct_off_52w_high": -28.322975140336816,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-02-03",
+        "days_to_earnings": 42,
+        "nearest_support": 275.0,
+        "nearest_resistance": 291.34,
+        "fair_value_mid": 311.47,
+        "fair_value_upside_pct": 8.9
+      },
+      "analyst": {
+        "consensus": "Strong Buy",
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 32.3,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "ES",
+      "profile": {
+        "price": 68.71,
+        "iv_rank": 18.709295400000002,
+        "iv_percentile": 11.9795151,
+        "hv_30": 14.67,
+        "rsi_14": 41.38,
+        "pct_off_52w_high": -9.841228185277522,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-02-11",
+        "days_to_earnings": 50,
+        "nearest_support": 68.39,
+        "nearest_resistance": 69.46,
+        "fair_value_mid": 68.8,
+        "fair_value_upside_pct": 0.1
+      },
+      "analyst": {
+        "consensus": "Hold",
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 32.1,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "WYNN",
+      "profile": {
+        "price": 79.66,
+        "iv_rank": 41.0279945,
+        "iv_percentile": 23.5527789,
+        "hv_30": 34.58,
+        "rsi_14": 43.24,
+        "pct_off_52w_high": -36.76774091125576,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-02-11",
+        "days_to_earnings": 50,
+        "nearest_support": 79.63,
+        "nearest_resistance": 79.89,
+        "fair_value_mid": 90.99,
+        "fair_value_upside_pct": 14.2
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "condor",
+          "score": 32.0,
+          "reasons": [],
+          "notes": []
+        },
+        {
+          "strategy": "cal_high_iv",
+          "score": 25.4,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "KHC",
+      "profile": {
+        "price": 23.64,
+        "iv_rank": 43.4755332,
+        "iv_percentile": 24.9909129,
+        "hv_30": 31.17,
+        "rsi_14": 40.29,
+        "pct_off_52w_high": -14.40984793627806,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-02-10",
+        "days_to_earnings": 49,
+        "nearest_support": 23.61,
+        "nearest_resistance": 23.71,
+        "fair_value_mid": 24.48,
+        "fair_value_upside_pct": 3.6
+      },
+      "analyst": {
+        "consensus": "Hold",
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "condor",
+          "score": 31.6,
+          "reasons": [],
+          "notes": []
+        },
+        {
+          "strategy": "cal_high_iv",
+          "score": 22.8,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "EL",
+      "profile": {
+        "price": 103.51,
+        "iv_rank": 11.6266807,
+        "iv_percentile": 9.816567800000001,
+        "hv_30": 37.92,
+        "rsi_14": 40.99,
+        "pct_off_52w_high": -13.460413008945734,
+        "price_above_ma50": false,
+        "price_above_ma200": true,
+        "earnings_date": "2027-02-04",
+        "days_to_earnings": 43,
+        "nearest_support": 103.09,
+        "nearest_resistance": 103.74,
+        "fair_value_mid": 98.66,
+        "fair_value_upside_pct": -4.7
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 31.5,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "FAST",
+      "profile": {
+        "price": 51.22,
+        "iv_rank": 17.5745118,
+        "iv_percentile": 21.2444975,
+        "hv_30": 26.07,
+        "rsi_14": 42.42,
+        "pct_off_52w_high": -7.794779477947793,
+        "price_above_ma50": false,
+        "price_above_ma200": true,
+        "earnings_date": "2027-01-19",
+        "days_to_earnings": 27,
+        "nearest_support": 50.64,
+        "nearest_resistance": 51.41,
+        "fair_value_mid": 49.6,
+        "fair_value_upside_pct": -3.2
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 31.3,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "APTV",
+      "profile": {
+        "price": 36.81,
+        "iv_rank": 43.3455433,
+        "iv_percentile": 38.8576455,
+        "hv_30": 46.63,
+        "rsi_14": 46.93,
+        "pct_off_52w_high": -52.0827909398594,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-02-01",
+        "days_to_earnings": 40,
+        "nearest_support": 35.14,
+        "nearest_resistance": 38.75,
+        "fair_value_mid": 48.2,
+        "fair_value_upside_pct": 30.9
+      },
+      "analyst": {
+        "consensus": "Buy",
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_high_iv",
+          "score": 31.2,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "F",
+      "profile": {
+        "price": 12.52,
+        "iv_rank": 27.644569800000003,
+        "iv_percentile": 15.8444587,
+        "hv_30": 44.9,
+        "rsi_14": 60.71,
+        "pct_off_52w_high": -28.211009174311936,
+        "price_above_ma50": true,
+        "price_above_ma200": false,
+        "earnings_date": "2027-02-09",
+        "days_to_earnings": 48,
+        "nearest_support": 12.38,
+        "nearest_resistance": 12.73,
+        "fair_value_mid": 12.96,
+        "fair_value_upside_pct": 3.5
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 30.8,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "FANG",
+      "profile": {
+        "price": 173.05,
+        "iv_rank": 20.6719552,
+        "iv_percentile": 1.9677490999999998,
+        "hv_30": 32.16,
+        "rsi_14": 45.23,
+        "pct_off_52w_high": -19.018203940287325,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2026-11-02",
+        "days_to_earnings": -51,
+        "nearest_support": 172.1,
+        "nearest_resistance": 180.0,
+        "fair_value_mid": 151.22,
+        "fair_value_upside_pct": -12.6
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 30.8,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "NI",
+      "profile": {
+        "price": 42.95,
+        "iv_rank": 21.928879300000002,
+        "iv_percentile": 25.6018244,
+        "hv_30": 18.88,
+        "rsi_14": 43.29,
+        "pct_off_52w_high": -12.489812550937236,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-02-10",
+        "days_to_earnings": 49,
+        "nearest_support": 42.18,
+        "nearest_resistance": 43.41,
+        "fair_value_mid": 40.99,
+        "fair_value_upside_pct": -4.6
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 30.3,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "BALL",
+      "profile": {
+        "price": 63.32,
+        "iv_rank": 37.732342,
+        "iv_percentile": 21.5576255,
+        "hv_30": 21.1,
+        "rsi_14": 44.72,
+        "pct_off_52w_high": -6.978110768326713,
+        "price_above_ma50": false,
+        "price_above_ma200": true,
+        "earnings_date": "2027-02-02",
+        "days_to_earnings": 41,
+        "nearest_support": 63.07,
+        "nearest_resistance": 63.5,
+        "fair_value_mid": 61.72,
+        "fair_value_upside_pct": -2.5
+      },
+      "analyst": {
+        "consensus": "Buy",
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_high_iv",
+          "score": 30.2,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "SLB",
+      "profile": {
+        "price": 46.27,
+        "iv_rank": 37.8475798,
+        "iv_percentile": 29.580687500000003,
+        "hv_30": 40.94,
+        "rsi_14": 47.85,
+        "pct_off_52w_high": -23.011647254575703,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-01-22",
+        "days_to_earnings": 30,
+        "nearest_support": 45.55,
+        "nearest_resistance": 47.17,
+        "fair_value_mid": 41.07,
+        "fair_value_upside_pct": -11.2
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_high_iv",
+          "score": 29.8,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "HAS",
+      "profile": {
+        "price": 107.55,
+        "iv_rank": 45.0336367,
+        "iv_percentile": 48.3087193,
+        "hv_30": 35.8,
+        "rsi_14": 39.88,
+        "pct_off_52w_high": -13.28011611030479,
+        "price_above_ma50": false,
+        "price_above_ma200": true,
+        "earnings_date": "2027-02-09",
+        "days_to_earnings": 48,
+        "nearest_support": 107.27,
+        "nearest_resistance": 110.0,
+        "fair_value_mid": 101.97,
+        "fair_value_upside_pct": -5.2
+      },
+      "analyst": {
+        "consensus": "Strong Buy",
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "condor",
+          "score": 28.9,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "CCI",
+      "profile": {
+        "price": 90.37,
+        "iv_rank": 28.758169900000002,
+        "iv_percentile": 11.314988,
+        "hv_30": 21.73,
+        "rsi_14": 65.37,
+        "pct_off_52w_high": -4.360249761879554,
+        "price_above_ma50": true,
+        "price_above_ma200": true,
+        "earnings_date": "2027-02-03",
+        "days_to_earnings": 42,
+        "nearest_support": 90.0,
+        "nearest_resistance": 91.5,
+        "fair_value_mid": 82.83,
+        "fair_value_upside_pct": -8.3
+      },
+      "analyst": {
+        "consensus": "Hold",
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 28.6,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "T",
+      "profile": {
+        "price": 23.95,
+        "iv_rank": 25.5827175,
+        "iv_percentile": 6.1505493,
+        "hv_30": 21.73,
+        "rsi_14": 67.37,
+        "pct_off_52w_high": -17.69759450171822,
+        "price_above_ma50": true,
+        "price_above_ma200": false,
+        "earnings_date": "2027-01-27",
+        "days_to_earnings": 35,
+        "nearest_support": 23.85,
+        "nearest_resistance": 23.96,
+        "fair_value_mid": 23.89,
+        "fair_value_upside_pct": -0.2
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 28.5,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "TSCO",
+      "profile": {
+        "price": 34.82,
+        "iv_rank": 40.6549274,
+        "iv_percentile": 33.7279447,
+        "hv_30": 38.92,
+        "rsi_14": 43.27,
+        "pct_off_52w_high": -37.520186614031935,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-02-04",
+        "days_to_earnings": 43,
+        "nearest_support": 33.88,
+        "nearest_resistance": 35.0,
+        "fair_value_mid": 38.18,
+        "fair_value_upside_pct": 9.7
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "condor",
+          "score": 28.2,
+          "reasons": [],
+          "notes": []
+        },
+        {
+          "strategy": "cal_high_iv",
+          "score": 23.5,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "PFE",
+      "profile": {
+        "price": 26.27,
+        "iv_rank": 45.8681523,
+        "iv_percentile": 21.958398300000002,
+        "hv_30": 29.68,
+        "rsi_14": 36.23,
+        "pct_off_52w_high": -14.680090938616432,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-02-02",
+        "days_to_earnings": 41,
+        "nearest_support": 25.83,
+        "nearest_resistance": 26.42,
+        "fair_value_mid": 27.45,
+        "fair_value_upside_pct": 4.5
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "condor",
+          "score": 27.4,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "Z",
+      "profile": {
+        "price": 27.42,
+        "iv_rank": 16.3645272,
+        "iv_percentile": 8.5646257,
+        "hv_30": 46.39,
+        "rsi_14": 42.94,
+        "pct_off_52w_high": -60.80057183702645,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-02-09",
+        "days_to_earnings": 48,
+        "nearest_support": 27.18,
+        "nearest_resistance": 28.31,
+        "fair_value_mid": 37.91,
+        "fair_value_upside_pct": 38.3
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 25.9,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "MSFT",
+      "profile": {
+        "price": 458.91,
+        "iv_rank": 24.192835,
+        "iv_percentile": 32.6730425,
+        "hv_30": 37.73,
+        "rsi_14": 46.08,
+        "pct_off_52w_high": -17.432529686937738,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-01-27",
+        "days_to_earnings": 35,
+        "nearest_support": 450.0,
+        "nearest_resistance": 466.32,
+        "fair_value_mid": 468.46,
+        "fair_value_upside_pct": 2.1
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 25.7,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "GPN",
+      "profile": {
+        "price": 88.95,
+        "iv_rank": 34.209552,
+        "iv_percentile": 25.415820099999998,
+        "hv_30": 46.01,
+        "rsi_14": 48.23,
+        "pct_off_52w_high": -12.442169504872528,
+        "price_above_ma50": false,
+        "price_above_ma200": true,
+        "earnings_date": "2026-11-05",
+        "days_to_earnings": -48,
+        "nearest_support": 86.54,
+        "nearest_resistance": 89.41,
+        "fair_value_mid": 84.93,
+        "fair_value_upside_pct": -4.5
+      },
+      "analyst": {
+        "consensus": "Hold",
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_high_iv",
+          "score": 25.1,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "LOW",
+      "profile": {
+        "price": 216.64,
+        "iv_rank": 20.5112599,
+        "iv_percentile": 9.7429798,
+        "hv_30": 25.93,
+        "rsi_14": 41.28,
+        "pct_off_52w_high": -24.618114756950487,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2026-11-18",
+        "days_to_earnings": -35,
+        "nearest_support": 211.75,
+        "nearest_resistance": 219.58,
+        "fair_value_mid": 223.21,
+        "fair_value_upside_pct": 3.0
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 25.0,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "DRAM",
+      "profile": {
+        "price": 40.25,
+        "iv_rank": 23.2028241,
+        "iv_percentile": 13.5243282,
+        "hv_30": null,
+        "rsi_14": 47.4,
+        "pct_off_52w_high": -50.136273538156594,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": null,
+        "days_to_earnings": null,
+        "nearest_support": 40.0,
+        "nearest_resistance": 41.59,
+        "fair_value_mid": 54.24,
+        "fair_value_upside_pct": 34.8
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 24.9,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "BWA",
+      "profile": {
+        "price": 49.15,
+        "iv_rank": 24.0254574,
+        "iv_percentile": 29.466941400000003,
+        "hv_30": 44.9,
+        "rsi_14": 46.72,
+        "pct_off_52w_high": -36.19369076982994,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-02-10",
+        "days_to_earnings": 49,
+        "nearest_support": 47.4,
+        "nearest_resistance": 50.0,
+        "fair_value_mid": 56.3,
+        "fair_value_upside_pct": 14.5
+      },
+      "analyst": {
+        "consensus": "Strong Buy",
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 24.4,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "TTWO",
+      "profile": {
+        "price": 212.19,
+        "iv_rank": 39.6931094,
+        "iv_percentile": 47.6851439,
+        "hv_30": 53.1,
+        "rsi_14": 45.98,
+        "pct_off_52w_high": -17.886304709570073,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-02-02",
+        "days_to_earnings": 41,
+        "nearest_support": 212.08,
+        "nearest_resistance": 215.66,
+        "fair_value_mid": 220.77,
+        "fair_value_upside_pct": 4.0
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_high_iv",
+          "score": 23.2,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "CL",
+      "profile": {
+        "price": 95.11,
+        "iv_rank": 28.6717063,
+        "iv_percentile": 20.147528100000002,
+        "hv_30": 16.15,
+        "rsi_14": 43.65,
+        "pct_off_52w_high": -5.82235864937122,
+        "price_above_ma50": false,
+        "price_above_ma200": true,
+        "earnings_date": "2027-01-29",
+        "days_to_earnings": 37,
+        "nearest_support": 94.86,
+        "nearest_resistance": 95.16,
+        "fair_value_mid": 92.01,
+        "fair_value_upside_pct": -3.3
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 23.1,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "KO",
+      "profile": {
+        "price": 93.28,
+        "iv_rank": 32.1156773,
+        "iv_percentile": 22.7413426,
+        "hv_30": 15.01,
+        "rsi_14": 42.98,
+        "pct_off_52w_high": -6.232408524326501,
+        "price_above_ma50": false,
+        "price_above_ma200": true,
+        "earnings_date": "2027-02-09",
+        "days_to_earnings": 48,
+        "nearest_support": 93.03,
+        "nearest_resistance": 93.57,
+        "fair_value_mid": 87.75,
+        "fair_value_upside_pct": -5.9
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_high_iv",
+          "score": 23.0,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "MDT",
+      "profile": {
+        "price": 93.1,
+        "iv_rank": 27.281279400000003,
+        "iv_percentile": 20.022741,
+        "hv_30": 25.12,
+        "rsi_14": 44.21,
+        "pct_off_52w_high": -11.299542682926829,
+        "price_above_ma50": false,
+        "price_above_ma200": true,
+        "earnings_date": "2026-11-24",
+        "days_to_earnings": -29,
+        "nearest_support": 92.53,
+        "nearest_resistance": 94.74,
+        "fair_value_mid": 91.68,
+        "fair_value_upside_pct": -1.5
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 22.6,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "CSX",
+      "profile": {
+        "price": 48.46,
+        "iv_rank": 27.139153,
+        "iv_percentile": 24.116069,
+        "hv_30": 22.37,
+        "rsi_14": 43.47,
+        "pct_off_52w_high": -8.961112154799917,
+        "price_above_ma50": false,
+        "price_above_ma200": true,
+        "earnings_date": "2027-01-28",
+        "days_to_earnings": 36,
+        "nearest_support": 47.93,
+        "nearest_resistance": 49.09,
+        "fair_value_mid": 46.95,
+        "fair_value_upside_pct": -3.1
+      },
+      "analyst": {
+        "consensus": "Buy",
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 22.3,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "EQT",
+      "profile": {
+        "price": 48.4,
+        "iv_rank": 26.642825199999997,
+        "iv_percentile": 18.3035359,
+        "hv_30": 35.71,
+        "rsi_14": 45.58,
+        "pct_off_52w_high": -28.75018401295452,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2026-10-27",
+        "days_to_earnings": -57,
+        "nearest_support": 48.36,
+        "nearest_resistance": 48.67,
+        "fair_value_mid": 52.96,
+        "fair_value_upside_pct": 9.4
+      },
+      "analyst": {
+        "consensus": "Buy",
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 22.1,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "HD",
+      "profile": {
+        "price": 330.44,
+        "iv_rank": 23.164219,
+        "iv_percentile": 12.746127500000002,
+        "hv_30": 21.38,
+        "rsi_14": 40.66,
+        "pct_off_52w_high": -15.499296765119553,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2026-11-17",
+        "days_to_earnings": -36,
+        "nearest_support": 330.31,
+        "nearest_resistance": 330.49,
+        "fair_value_mid": 335.76,
+        "fair_value_upside_pct": 1.6
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 22.0,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "COO",
+      "profile": {
+        "price": 59.02,
+        "iv_rank": 29.0316642,
+        "iv_percentile": 24.5006822,
+        "hv_30": 35.92,
+        "rsi_14": 46.95,
+        "pct_off_52w_high": -30.004743833017066,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2026-12-03",
+        "days_to_earnings": -20,
+        "nearest_support": 58.66,
+        "nearest_resistance": 60.0,
+        "fair_value_mid": 65.0,
+        "fair_value_upside_pct": 10.1
+      },
+      "analyst": {
+        "consensus": "Hold",
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 21.8,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "MRK",
+      "profile": {
+        "price": 136.19,
+        "iv_rank": 23.5119048,
+        "iv_percentile": 22.5982443,
+        "hv_30": 24.27,
+        "rsi_14": 41.32,
+        "pct_off_52w_high": -12.949824224992005,
+        "price_above_ma50": false,
+        "price_above_ma200": true,
+        "earnings_date": "2027-02-02",
+        "days_to_earnings": 41,
+        "nearest_support": 135.05,
+        "nearest_resistance": 139.0,
+        "fair_value_mid": 133.87,
+        "fair_value_upside_pct": -1.7
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 21.8,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "APO",
+      "profile": {
+        "price": 115.18,
+        "iv_rank": 29.755234400000003,
+        "iv_percentile": 17.8887265,
+        "hv_30": 45.39,
+        "rsi_14": 49.09,
+        "pct_off_52w_high": -24.571054354944323,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-02-08",
+        "days_to_earnings": 47,
+        "nearest_support": 114.37,
+        "nearest_resistance": 116.57,
+        "fair_value_mid": 122.48,
+        "fair_value_upside_pct": 6.3
+      },
+      "analyst": {
+        "consensus": "Buy",
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 21.6,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "MET",
+      "profile": {
+        "price": 90.37,
+        "iv_rank": 41.055409,
+        "iv_percentile": 26.8042595,
+        "hv_30": 36.0,
+        "rsi_14": 38.51,
+        "pct_off_52w_high": -12.745003379356948,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-02-03",
+        "days_to_earnings": 42,
+        "nearest_support": 90.0,
+        "nearest_resistance": 91.65,
+        "fair_value_mid": 91.26,
+        "fair_value_upside_pct": 1.0
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "condor",
+          "score": 21.4,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "OKLO",
+      "profile": {
+        "price": 20.39,
+        "iv_rank": 37.0678499,
+        "iv_percentile": 16.1269335,
+        "hv_30": null,
+        "rsi_14": 46.7,
+        "pct_off_52w_high": -80.63811603836292,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2026-11-06",
+        "days_to_earnings": -47,
+        "nearest_support": 20.0,
+        "nearest_resistance": 23.61,
+        "fair_value_mid": 42.28,
+        "fair_value_upside_pct": 107.3
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_high_iv",
+          "score": 21.4,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "MS",
+      "profile": {
+        "price": 167.29,
+        "iv_rank": 33.2779393,
+        "iv_percentile": 43.3231772,
+        "hv_30": 35.02,
+        "rsi_14": 44.74,
+        "pct_off_52w_high": -26.803762852767456,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-01-21",
+        "days_to_earnings": 29,
+        "nearest_support": 163.09,
+        "nearest_resistance": 170.0,
+        "fair_value_mid": 185.51,
+        "fair_value_upside_pct": 10.9
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_high_iv",
+          "score": 20.7,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "PAYX",
+      "profile": {
+        "price": 109.5,
+        "iv_rank": 30.5577689,
+        "iv_percentile": 25.912858999999997,
+        "hv_30": 24.88,
+        "rsi_14": 44.19,
+        "pct_off_52w_high": -14.009737710067538,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2026-12-22",
+        "days_to_earnings": -1,
+        "nearest_support": 107.24,
+        "nearest_resistance": 109.9,
+        "fair_value_mid": 110.43,
+        "fair_value_upside_pct": 0.8
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_high_iv",
+          "score": 20.5,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "C",
+      "profile": {
+        "price": 110.43,
+        "iv_rank": 26.6548985,
+        "iv_percentile": 34.5658664,
+        "hv_30": 29.45,
+        "rsi_14": 42.81,
+        "pct_off_52w_high": -24.191666094597366,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-01-14",
+        "days_to_earnings": 22,
+        "nearest_support": 110.23,
+        "nearest_resistance": 117.09,
+        "fair_value_mid": 121.43,
+        "fair_value_upside_pct": 10.0
+      },
+      "analyst": {
+        "consensus": null,
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 18.7,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "CTSH",
+      "profile": {
+        "price": 60.05,
+        "iv_rank": 28.806907399999996,
+        "iv_percentile": 23.9474903,
+        "hv_30": 33.28,
+        "rsi_14": 44.68,
+        "pct_off_52w_high": -30.738177623990776,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-02-03",
+        "days_to_earnings": 42,
+        "nearest_support": 60.04,
+        "nearest_resistance": 61.16,
+        "fair_value_mid": 61.69,
+        "fair_value_upside_pct": 2.7
+      },
+      "analyst": {
+        "consensus": "Hold",
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 18.3,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "BG",
+      "profile": {
+        "price": 87.86,
+        "iv_rank": 39.8373984,
+        "iv_percentile": 28.888436699999996,
+        "hv_30": 43.13,
+        "rsi_14": 41.86,
+        "pct_off_52w_high": -33.14055246937067,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-02-03",
+        "days_to_earnings": 42,
+        "nearest_support": 85.56,
+        "nearest_resistance": 90.0,
+        "fair_value_mid": 103.12,
+        "fair_value_upside_pct": 17.4
+      },
+      "analyst": {
+        "consensus": "Strong Buy",
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_high_iv",
+          "score": 18.1,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "AOS",
+      "profile": {
+        "price": 61.06,
+        "iv_rank": 34.7940866,
+        "iv_percentile": 28.082299100000004,
+        "hv_30": 27.54,
+        "rsi_14": 41.33,
+        "pct_off_52w_high": -24.120790356654652,
+        "price_above_ma50": false,
+        "price_above_ma200": false,
+        "earnings_date": "2027-02-04",
+        "days_to_earnings": 43,
+        "nearest_support": 60.56,
+        "nearest_resistance": 61.7,
+        "fair_value_mid": 64.04,
+        "fair_value_upside_pct": 4.9
+      },
+      "analyst": {
+        "consensus": "Hold",
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_high_iv",
+          "score": 17.6,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "ticker": "APA",
+      "profile": {
+        "price": 41.36,
+        "iv_rank": 23.7201365,
+        "iv_percentile": 0.8537171,
+        "hv_30": 45.17,
+        "rsi_14": 42.74,
+        "pct_off_52w_high": -21.69632714880727,
+        "price_above_ma50": false,
+        "price_above_ma200": true,
+        "earnings_date": "2026-11-04",
+        "days_to_earnings": -49,
+        "nearest_support": 41.23,
+        "nearest_resistance": 41.41,
+        "fair_value_mid": 52.29,
+        "fair_value_upside_pct": 26.4
+      },
+      "analyst": {
+        "consensus": "Hold",
+        "target_median": null,
+        "upside_pct": null
+      },
+      "strategies": [
+        {
+          "strategy": "cal_low_iv",
+          "score": 16.2,
+          "reasons": [],
+          "notes": []
+        }
+      ]
+    }
+  ]
+}
